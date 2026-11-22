@@ -49,7 +49,7 @@ index 2fca6a5c01ba1..0b68e13351ff9 100644
  			cur--;
  			goto out;
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index e4dadec2382ff..66d51933925a2 100644
+index 3165fa5a5a1f7..f1c926507ed37 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -828,11 +828,16 @@ int __arm_smmu_cmdq_issue_cmdlist(struct arm_smmu_device *smmu,
@@ -111,5 +111,5 @@ index bdd20666d1eb1..4f4480ae7a3f2 100644
   * @idr: Implemented features for ARM SMMU Non-secure programming interface
   * @iidr: Information about the implementation and implementer of ARM SMMU,
 -- 
-2.43.0
+2.53.0
 

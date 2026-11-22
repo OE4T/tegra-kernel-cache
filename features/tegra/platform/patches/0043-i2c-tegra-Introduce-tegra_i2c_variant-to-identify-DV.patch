@@ -266,5 +266,5 @@ index 1ada54581e383..5d404d12ff192 100644
  
  static int tegra_i2c_init_clocks(struct tegra_i2c_dev *i2c_dev)
 -- 
-2.43.0
+2.53.0
 

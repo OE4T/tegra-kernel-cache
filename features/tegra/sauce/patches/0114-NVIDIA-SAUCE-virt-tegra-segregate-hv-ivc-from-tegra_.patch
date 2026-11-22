@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Manish Bhardwaj <mbhardwaj@nvidia.com>
 Date: Tue, 9 Dec 2025 15:33:17 +0000
-Subject: [PATCH 114/240] NVIDIA: SAUCE: virt: tegra: segregate hv ivc from
+Subject: [PATCH 114/239] NVIDIA: SAUCE: virt: tegra: segregate hv ivc from
  tegra_hv driver
 
 Previously, tegra_hv.c driver was having hypervisor
@@ -2416,5 +2416,5 @@ index 59984d04af3fd..77fc7c25a7f20 100644
   * @brief          Query IVC meta data from hypervisor
   *
 -- 
-2.43.0
+2.53.0
 

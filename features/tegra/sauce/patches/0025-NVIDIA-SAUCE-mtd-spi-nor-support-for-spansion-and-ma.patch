@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Vishwaroop A <va@nvidia.com>
 Date: Mon, 27 Mar 2023 04:44:56 +0000
-Subject: [PATCH 025/240] NVIDIA: SAUCE: mtd: spi-nor: support for spansion and
+Subject: [PATCH 025/239] NVIDIA: SAUCE: mtd: spi-nor: support for spansion and
  macronix
 
 Add flash info for spansion and macronix flash
@@ -56,5 +56,5 @@ index 5a9f6483ac4fb..be599c0682da7 100644
  		.id = SNOR_ID(0x01, 0x20, 0x18, 0x4d, 0x01, 0x81),
  		.name = "s25fs128s1",
 -- 
-2.43.0
+2.53.0
 

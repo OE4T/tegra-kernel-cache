@@ -244,5 +244,5 @@ index ac7b4c37b6aff..c88bcb0e1d9f9 100644
  	dma_cap_set(DMA_PRIVATE, tdma->dma_dev.cap_mask);
  	dma_cap_set(DMA_MEMCPY, tdma->dma_dev.cap_mask);
 -- 
-2.43.0
+2.53.0
 

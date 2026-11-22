@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Prathamesh Shete <pshete@nvidia.com>
 Date: Wed, 21 May 2025 05:03:17 +0000
-Subject: [PATCH 129/240] NVIDIA: SAUCE: pinctrl: tegra: Enhance suspend/resume
+Subject: [PATCH 129/239] NVIDIA: SAUCE: pinctrl: tegra: Enhance suspend/resume
  to save per-pingroup configuration
 
 Previously, the Tegra pinctrl suspend/resume logic saved and restored
@@ -218,5 +218,5 @@ index 0cb7a705a5243..2282a96af025c 100644
  		pmx->regs[i] = devm_platform_ioremap_resource(pdev, i);
  		if (IS_ERR(pmx->regs[i]))
 -- 
-2.43.0
+2.53.0
 

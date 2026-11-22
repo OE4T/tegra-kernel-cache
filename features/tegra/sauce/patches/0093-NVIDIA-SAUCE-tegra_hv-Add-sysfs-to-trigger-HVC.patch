@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Ronak Pithadiya <rpithadiya@nvidia.com>
 Date: Wed, 13 Aug 2025 07:31:03 +0000
-Subject: [PATCH 093/240] NVIDIA: SAUCE: tegra_hv: Add sysfs to trigger HVC
+Subject: [PATCH 093/239] NVIDIA: SAUCE: tegra_hv: Add sysfs to trigger HVC
 
 Added hyp_guest_enter_vm_op function to trigger
 hypercall to update VM_OP transition completed
@@ -153,5 +153,5 @@ index e735b6f172495..d8ac0cc255521 100644
 +
  #endif /* _TEGRA_HV_SYSMGR_H */
 -- 
-2.43.0
+2.53.0
 

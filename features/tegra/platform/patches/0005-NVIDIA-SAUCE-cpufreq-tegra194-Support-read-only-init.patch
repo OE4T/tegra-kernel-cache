@@ -231,5 +231,5 @@ index de989cef6d649..e0e742a034171 100644
  
  	data->cpu_data = devm_kcalloc(&pdev->dev, data->soc->num_clusters *
 -- 
-2.43.0
+2.53.0
 

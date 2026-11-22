@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Prasun Kumar <prasunk@nvidia.com>
 Date: Fri, 17 Feb 2023 16:11:37 +0530
-Subject: [PATCH 075/240] NVIDIA: SAUCE: hsierrrptinj: Update Ethernet IP
+Subject: [PATCH 075/239] NVIDIA: SAUCE: hsierrrptinj: Update Ethernet IP
  instances
 
 Updated number of instances for Ethernet driver:
@@ -40,5 +40,5 @@ index 664e17263496e..79cf0b6b13b7c 100644
  /* This directory entry will point to `/sys/kernel/debug/tegra_hsierrrptinj`. */
  static struct dentry *hsierrrptinj_debugfs_root;
 -- 
-2.43.0
+2.53.0
 

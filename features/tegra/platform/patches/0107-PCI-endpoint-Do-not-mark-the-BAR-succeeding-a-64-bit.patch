@@ -58,7 +58,7 @@ index 60e74ac782af3..00dc169d33125 100644
  };
  
 diff --git a/drivers/pci/controller/dwc/pcie-qcom-ep.c b/drivers/pci/controller/dwc/pcie-qcom-ep.c
-index f1bc0ac81a928..f461087871fe3 100644
+index 72bb2a2dd238e..668d7548b9ef8 100644
 --- a/drivers/pci/controller/dwc/pcie-qcom-ep.c
 +++ b/drivers/pci/controller/dwc/pcie-qcom-ep.c
 @@ -824,9 +824,7 @@ static const struct pci_epc_features qcom_pcie_epc_features = {
@@ -142,5 +142,5 @@ index 4286bfdbfdfad..39d44ab85ecda 100644
   *		only_64bit should not be set on a BAR of type BAR_RESERVED.
   *		(If BARx is a 64-bit BAR that an EPF driver is not allowed to
 -- 
-2.43.0
+2.53.0
 

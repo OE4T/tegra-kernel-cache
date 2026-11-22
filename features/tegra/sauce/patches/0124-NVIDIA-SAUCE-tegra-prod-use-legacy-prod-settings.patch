@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Krishna Yarlagadda <kyarlagadda@nvidia.com>
 Date: Mon, 26 Jun 2023 08:45:11 +0000
-Subject: [PATCH 124/240] NVIDIA: SAUCE: tegra: prod: use legacy prod settings
+Subject: [PATCH 124/239] NVIDIA: SAUCE: tegra: prod: use legacy prod settings
 
 This is an integration squash commit of following commits:
 
@@ -225,5 +225,5 @@ index fdef1c7352481..cecfc691b8c7c 100644
  	if (IS_ERR(tegra_host->pinctrl_sdmmc)) {
  		dev_dbg(dev, "No pinctrl info, err: %ld\n",
 -- 
-2.43.0
+2.53.0
 

@@ -31,5 +31,5 @@ index c1bdea8c853fe..ab75d50cc85c4 100644
   * ErrLog0 only. But additional information is printed for errors from
   * APB targets because for them:
 -- 
-2.43.0
+2.53.0
 

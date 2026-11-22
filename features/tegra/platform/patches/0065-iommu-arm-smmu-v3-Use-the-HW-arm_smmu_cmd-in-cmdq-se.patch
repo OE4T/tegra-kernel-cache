@@ -19,7 +19,7 @@ Tested-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index d09f03af21b05..de3d7d51ec113 100644
+index 1f88cec076dc0..e5f9b28013d5c 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -370,12 +370,12 @@ static int arm_smmu_cmdq_build_cmd(u64 *cmd, struct arm_smmu_cmdq_ent *ent)
@@ -156,10 +156,10 @@ index c31c899a97669..15294bb1cf3ae 100644
  	 * An implementation should define its own type other than the default
  	 * IOMMU_HW_INFO_TYPE_ARM_SMMUV3. And it must validate the input @type
 diff --git a/drivers/iommu/arm/arm-smmu-v3/tegra241-cmdqv.c b/drivers/iommu/arm/arm-smmu-v3/tegra241-cmdqv.c
-index 3652ba0686adb..a05c436bb90a9 100644
+index 0672c223c8e6c..65bb2bcd8cf71 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/tegra241-cmdqv.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/tegra241-cmdqv.c
-@@ -394,9 +394,9 @@ static irqreturn_t tegra241_cmdqv_isr(int irq, void *devid)
+@@ -392,9 +392,9 @@ static irqreturn_t tegra241_cmdqv_isr(int irq, void *devid)
  
  /* Command Queue Function */
  
@@ -171,7 +171,7 @@ index 3652ba0686adb..a05c436bb90a9 100644
  	case CMDQ_OP_TLBI_NH_ASID:
  	case CMDQ_OP_TLBI_NH_VA:
  	case CMDQ_OP_ATC_INV:
-@@ -408,7 +408,7 @@ static bool tegra241_guest_vcmdq_supports_cmd(struct arm_smmu_cmdq_ent *ent)
+@@ -406,7 +406,7 @@ static bool tegra241_guest_vcmdq_supports_cmd(struct arm_smmu_cmdq_ent *ent)
  
  static struct arm_smmu_cmdq *
  tegra241_cmdqv_get_cmdq(struct arm_smmu_device *smmu,
@@ -180,7 +180,7 @@ index 3652ba0686adb..a05c436bb90a9 100644
  {
  	struct tegra241_cmdqv *cmdqv =
  		container_of(smmu, struct tegra241_cmdqv, smmu);
-@@ -436,7 +436,7 @@ tegra241_cmdqv_get_cmdq(struct arm_smmu_device *smmu,
+@@ -434,7 +434,7 @@ tegra241_cmdqv_get_cmdq(struct arm_smmu_device *smmu,
  		return NULL;
  
  	/* Unsupported CMD goes for smmu->cmdq pathway */
@@ -190,5 +190,5 @@ index 3652ba0686adb..a05c436bb90a9 100644
  	return &vcmdq->cmdq;
  }
 -- 
-2.43.0
+2.53.0
 

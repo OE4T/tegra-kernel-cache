@@ -70,5 +70,5 @@ index 44584eed63744..554f05e09f983 100644
  				       tegra->soc->num_supplies,
  				       sizeof(*tegra->supplies), GFP_KERNEL);
 -- 
-2.43.0
+2.53.0
 

@@ -54,5 +54,5 @@ index 02aab4f2389e8..9d05c5faa13b3 100644
  	err = devm_snd_soc_register_card(dev, card);
  	if (err)
 -- 
-2.43.0
+2.53.0
 

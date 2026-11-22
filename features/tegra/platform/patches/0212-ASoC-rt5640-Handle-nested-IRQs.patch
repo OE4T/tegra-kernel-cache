@@ -70,5 +70,5 @@ index 411300894eff3..650655aeea53f 100644
  		rt5640->jack = NULL;
  		return;
 -- 
-2.43.0
+2.53.0
 

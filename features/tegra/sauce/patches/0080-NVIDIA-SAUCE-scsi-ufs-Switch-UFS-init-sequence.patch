@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Abhilash G <abhilashg@nvidia.com>
 Date: Thu, 1 Jun 2023 10:21:25 +0000
-Subject: [PATCH 080/240] NVIDIA: SAUCE: scsi: ufs: Switch UFS init sequence
+Subject: [PATCH 080/239] NVIDIA: SAUCE: scsi: ufs: Switch UFS init sequence
 
 Switch UFS init sequence from
 LS x1 -> HS x2 to
@@ -18,10 +18,10 @@ Reviewed-on: https://git-master.nvidia.com/r/c/linux-stable/+/2914016
 Reviewed-by: Laxman Dewangan <ldewangan@nvidia.com>
 
 diff --git a/drivers/ufs/core/ufshcd.c b/drivers/ufs/core/ufshcd.c
-index 52df1df6333aa..eb69862b49b52 100644
+index 97f86b6905b56..1bcb7cfcba848 100644
 --- a/drivers/ufs/core/ufshcd.c
 +++ b/drivers/ufs/core/ufshcd.c
-@@ -4705,8 +4705,6 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
+@@ -4710,8 +4710,6 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
  	 * - PA_HSSERIES
  	 */
  	ufshcd_dme_set(hba, UIC_ARG_MIB(PA_RXGEAR), pwr_mode->gear_rx);
@@ -30,7 +30,7 @@ index 52df1df6333aa..eb69862b49b52 100644
  	if (pwr_mode->pwr_rx == FASTAUTO_MODE ||
  			pwr_mode->pwr_rx == FAST_MODE)
  		ufshcd_dme_set(hba, UIC_ARG_MIB(PA_RXTERMINATION), true);
-@@ -4714,8 +4712,6 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
+@@ -4719,8 +4717,6 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
  		ufshcd_dme_set(hba, UIC_ARG_MIB(PA_RXTERMINATION), false);
  
  	ufshcd_dme_set(hba, UIC_ARG_MIB(PA_TXGEAR), pwr_mode->gear_tx);
@@ -39,7 +39,7 @@ index 52df1df6333aa..eb69862b49b52 100644
  	if (pwr_mode->pwr_tx == FASTAUTO_MODE ||
  			pwr_mode->pwr_tx == FAST_MODE)
  		ufshcd_dme_set(hba, UIC_ARG_MIB(PA_TXTERMINATION), true);
-@@ -4757,6 +4753,20 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
+@@ -4762,6 +4758,20 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
  	if (ret) {
  		dev_err(hba->dev,
  			"%s: power mode change failed %d\n", __func__, ret);
@@ -61,5 +61,5 @@ index 52df1df6333aa..eb69862b49b52 100644
  		memcpy(&hba->pwr_info, pwr_mode,
  			sizeof(struct ufs_pa_layer_attr));
 -- 
-2.43.0
+2.53.0
 

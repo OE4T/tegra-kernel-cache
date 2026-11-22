@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Prasanna Kerekoppa <prasanna.kerekoppa@infineon.com>
 Date: Tue, 12 Apr 2022 03:00:47 +0000
-Subject: [PATCH 040/240] NVIDIA: SAUCE: brcmfmac: Fix PCIE suspend/resume
+Subject: [PATCH 040/239] NVIDIA: SAUCE: brcmfmac: Fix PCIE suspend/resume
  issue
 
 This change fixes the issue of PCIE suspend issue for the chips
@@ -21,7 +21,7 @@ Signed-off-by: Revanth Kumar Uppala <ruppala@nvidia.com>
 Reviewed-on: https://git-master.nvidia.com/r/c/linux-stable/+/2914037
 
 diff --git a/drivers/net/wireless/broadcom/brcm80211/brcmfmac/msgbuf.c b/drivers/net/wireless/broadcom/brcm80211/brcmfmac/msgbuf.c
-index 45fbcbdc7d9e4..00d53d6596851 100644
+index f850e64108c41..83dd0b7111e82 100644
 --- a/drivers/net/wireless/broadcom/brcm80211/brcmfmac/msgbuf.c
 +++ b/drivers/net/wireless/broadcom/brcm80211/brcmfmac/msgbuf.c
 @@ -23,6 +23,7 @@
@@ -77,7 +77,7 @@ index 45fbcbdc7d9e4..00d53d6596851 100644
  
  
  static struct brcmf_msgbuf_pktids *
-@@ -427,6 +445,34 @@ static void brcmf_msgbuf_release_pktids(struct brcmf_msgbuf *msgbuf)
+@@ -428,6 +446,34 @@ static void brcmf_msgbuf_release_pktids(struct brcmf_msgbuf *msgbuf)
  					   msgbuf->tx_pktids);
  }
  
@@ -112,7 +112,7 @@ index 45fbcbdc7d9e4..00d53d6596851 100644
  
  static int brcmf_msgbuf_tx_ioctl(struct brcmf_pub *drvr, int ifidx,
  				 uint cmd, void *buf, uint len)
-@@ -1284,6 +1330,21 @@ brcmf_msgbuf_process_flow_ring_delete_response(struct brcmf_msgbuf *msgbuf,
+@@ -1319,6 +1365,21 @@ brcmf_msgbuf_process_flow_ring_delete_response(struct brcmf_msgbuf *msgbuf,
  	brcmf_msgbuf_remove_flowring(msgbuf, flowid);
  }
  
@@ -134,7 +134,7 @@ index 45fbcbdc7d9e4..00d53d6596851 100644
  
  static void brcmf_msgbuf_process_msgtype(struct brcmf_msgbuf *msgbuf, void *buf)
  {
-@@ -1327,6 +1388,11 @@ static void brcmf_msgbuf_process_msgtype(struct brcmf_msgbuf *msgbuf, void *buf)
+@@ -1362,6 +1423,11 @@ static void brcmf_msgbuf_process_msgtype(struct brcmf_msgbuf *msgbuf, void *buf)
  		brcmf_dbg(MSGBUF, "MSGBUF_TYPE_RX_CMPLT\n");
  		brcmf_msgbuf_process_rx_complete(msgbuf, buf);
  		break;
@@ -458,5 +458,5 @@ index 8e6c227e8315c..8e4f486378944 100644
 +
  #endif /* BRCMFMAC_PCIE_H */
 -- 
-2.43.0
+2.53.0
 

@@ -186,7 +186,7 @@ index b254a94b2003d..af3b9eec897b8 100644
  };
  
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index ea9189f21fa0a..37b9fd62cf930 100644
+index ae5cefc83cad6..4b55e69197a59 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -26,6 +26,7 @@
@@ -617,5 +617,5 @@ index 03e924a2725c5..ce2665034374d 100644
  }
  
 -- 
-2.43.0
+2.53.0
 

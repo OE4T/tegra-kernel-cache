@@ -129,5 +129,5 @@ index 06ed30bef3687..19568aed36989 100644
  					      tegra_dma_of_xlate, tdma);
  	if (ret < 0) {
 -- 
-2.43.0
+2.53.0
 

@@ -37,7 +37,7 @@ index c1eb2ae2023ff..006d8159622d1 100644
  	return ERR_PTR(ret);
  }
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 2120957a03a7d..ea9189f21fa0a 100644
+index d500b328039e5..ae5cefc83cad6 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -2560,7 +2560,7 @@ static void arm_smmu_domain_free_paging(struct iommu_domain *domain)
@@ -75,5 +75,5 @@ index 026b1145b0bb0..03e924a2725c5 100644
  struct arm_smmu_cd *arm_smmu_get_cd_ptr(struct arm_smmu_master *master,
  					u32 ssid);
 -- 
-2.43.0
+2.53.0
 

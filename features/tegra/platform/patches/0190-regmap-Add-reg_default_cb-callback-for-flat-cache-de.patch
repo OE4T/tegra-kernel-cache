@@ -84,7 +84,7 @@ index 492b9ff46fd17..27d0e670b8c7b 100644
  		map->lock(map->lock_arg);
  		ret = map->cache_ops->populate(map);
 diff --git a/drivers/base/regmap/regmap.c b/drivers/base/regmap/regmap.c
-index a648218507236..a85cfafccec12 100644
+index b80bbe9033188..cec1876959001 100644
 --- a/drivers/base/regmap/regmap.c
 +++ b/drivers/base/regmap/regmap.c
 @@ -813,6 +813,7 @@ struct regmap *__regmap_init(struct device *dev,
@@ -143,5 +143,5 @@ index bbb8b1b11a4fb..df7640ce0d8ea 100644
  int regmap_get_max_register(struct regmap *map);
  int regmap_get_reg_stride(struct regmap *map);
 -- 
-2.43.0
+2.53.0
 

@@ -87,7 +87,7 @@ index 7afb574140399..2fca6a5c01ba1 100644
  		if (ret) {
  			cur--;
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 46dd72f7db108..fa0f74fc82c1b 100644
+index 43fcb63c486cc..bd4d883d2b12f 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -267,9 +267,12 @@ static int queue_remove_raw(struct arm_smmu_queue *q, u64 *ent)
@@ -341,10 +341,10 @@ index 15294bb1cf3ae..1be1073d0963a 100644
  
  #ifdef CONFIG_ARM_SMMU_V3_SVA
 diff --git a/drivers/iommu/arm/arm-smmu-v3/tegra241-cmdqv.c b/drivers/iommu/arm/arm-smmu-v3/tegra241-cmdqv.c
-index a05c436bb90a9..d1592e8c8d00a 100644
+index 65bb2bcd8cf71..7d4edd801ec43 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/tegra241-cmdqv.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/tegra241-cmdqv.c
-@@ -454,16 +454,16 @@ tegra241_cmdqv_get_cmdq(struct arm_smmu_device *smmu,
+@@ -452,16 +452,16 @@ tegra241_cmdqv_get_cmdq(struct arm_smmu_device *smmu,
  static void tegra241_vcmdq_hw_flush_timeout(struct tegra241_vcmdq *vcmdq)
  {
  	struct arm_smmu_device *smmu = &vcmdq->cmdqv->smmu;
@@ -366,5 +366,5 @@ index a05c436bb90a9..d1592e8c8d00a 100644
  
  /* This function is for LVCMDQ, so @vcmdq must not be unmapped yet */
 -- 
-2.43.0
+2.53.0
 

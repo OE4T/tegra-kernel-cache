@@ -39,5 +39,5 @@ index 090499a7a7ebe..274ba748ccf9e 100644
  
  static const struct tegra_pmc_soc tegra264_pmc_soc = {
 -- 
-2.43.0
+2.53.0
 

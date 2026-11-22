@@ -29,7 +29,7 @@ Signed-off-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index f687cd27143b8..b483c4c51c903 100644
+index 80c05d3029228..53344f50e0c4b 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -2596,23 +2596,19 @@ static void arm_smmu_tlb_inv_context(void *cookie)
@@ -315,5 +315,5 @@ index 9ab3a84981904..a72bbe87f6ab7 100644
  			      struct arm_smmu_cmdq *cmdq);
  int arm_smmu_init_one_queue(struct arm_smmu_device *smmu,
 -- 
-2.43.0
+2.53.0
 

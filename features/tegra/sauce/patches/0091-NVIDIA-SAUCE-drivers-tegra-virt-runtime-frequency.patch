@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Vishnu Mandalapu <vmandalapu@nvidia.com>
 Date: Tue, 4 Feb 2025 19:55:12 +0000
-Subject: [PATCH 091/240] NVIDIA: SAUCE: drivers: tegra: virt: runtime
+Subject: [PATCH 091/239] NVIDIA: SAUCE: drivers: tegra: virt: runtime
  frequency
 
  - Add support to change VM profiler frequency in runtime.
@@ -45,5 +45,5 @@ index 0b337ec2165de..bd73c57e85c8a 100644
  	hyp_call44(HVC_NR_TRACE_SET_EVENT_MASK, args);
  	return (int) args[0];
 -- 
-2.43.0
+2.53.0
 

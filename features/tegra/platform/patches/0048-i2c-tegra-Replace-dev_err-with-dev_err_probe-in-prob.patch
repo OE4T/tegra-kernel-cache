@@ -55,5 +55,5 @@ index d5d7696518f93..3010c4b17a9c9 100644
  		ret = tegra_i2c_init(i2c_dev);
  
 -- 
-2.43.0
+2.53.0
 

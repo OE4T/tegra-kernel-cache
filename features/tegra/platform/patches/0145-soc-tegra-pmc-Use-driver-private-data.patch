@@ -30,5 +30,5 @@ index da8890520fc8d..9cfa7c3d5cae6 100644
  
  	value = tegra_pmc_readl(pmc, pmc->soc->regs->rst_status);
 -- 
-2.43.0
+2.53.0
 

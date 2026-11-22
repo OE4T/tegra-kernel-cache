@@ -41,7 +41,7 @@ index 75c6ba532c20c..82f3e2f20cee7 100644
  | Freescale/NXP  | LS2080A/LS1043A | A-008585        | FSL_ERRATUM_A008585         |
  +----------------+-----------------+-----------------+-----------------------------+
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 66d51933925a2..39beb44d461c1 100644
+index f1c926507ed37..541a11a1c9c77 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -5335,8 +5335,10 @@ static int arm_smmu_device_dt_probe(struct platform_device *pdev,
@@ -57,5 +57,5 @@ index 66d51933925a2..39beb44d461c1 100644
  	return ret;
  }
 -- 
-2.43.0
+2.53.0
 

@@ -637,5 +637,5 @@ index 274ba748ccf9e..b95b62294d7af 100644
  	.pin_descs = tegra234_pin_descs,
  	.regs = &tegra234_pmc_regs,
 -- 
-2.43.0
+2.53.0
 

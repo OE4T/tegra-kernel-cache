@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Narayan Reddy <narayanr@nvidia.com>
 Date: Wed, 22 Sep 2021 05:06:38 +0530
-Subject: [PATCH 029/240] NVIDIA: SAUCE: net: phy: aquantia: Enable MAC
+Subject: [PATCH 029/239] NVIDIA: SAUCE: net: phy: aquantia: Enable MAC
  Controlled EEE
 
 Enable MAC Controlled EEE to support EEE from
@@ -51,5 +51,5 @@ index 817d5111dbbfe..0591f24787f61 100644
  	/* Check that the PHY interface type is compatible */
  	if (phydev->interface != PHY_INTERFACE_MODE_SGMII &&
 -- 
-2.43.0
+2.53.0
 

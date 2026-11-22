@@ -36,5 +36,5 @@ index f50e771db24b0..7fdc81febc1fa 100644
  	case RT5640_SCLK_S_MCLK:
  		ret = clk_set_rate(rt5640->mclk, freq);
 -- 
-2.43.0
+2.53.0
 

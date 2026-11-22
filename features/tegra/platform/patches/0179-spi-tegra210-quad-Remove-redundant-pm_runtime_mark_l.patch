@@ -43,5 +43,5 @@ index d218da904e08f..0175480b1f9a4 100644
  
  	return spi_controller_resume(host);
 -- 
-2.43.0
+2.53.0
 

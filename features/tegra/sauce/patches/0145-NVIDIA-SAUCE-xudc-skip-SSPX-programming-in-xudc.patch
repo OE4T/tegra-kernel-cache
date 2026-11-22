@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Sing-Han Chen <singhanc@nvidia.com>
 Date: Thu, 20 Jun 2024 10:07:53 +0000
-Subject: [PATCH 145/240] NVIDIA: SAUCE: xudc: skip SSPX programming in xudc
+Subject: [PATCH 145/239] NVIDIA: SAUCE: xudc: skip SSPX programming in xudc
 
 This is a temporary change to skip SSPX programming.
 For poject with different settings, these registers
@@ -104,5 +104,5 @@ index 83ab8082010f8..e1e24ea97e3ab 100644
  
  static const struct of_device_id tegra_xudc_of_match[] = {
 -- 
-2.43.0
+2.53.0
 

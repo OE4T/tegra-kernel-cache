@@ -28,5 +28,5 @@ index 49033833c313a..8e101f1309848 100644
  #define WAKE_AOWAKE_SW_STATUS_W_0	0x49c
  #define WAKE_AOWAKE_SW_STATUS(x)	(0x4a0 + ((x) << 2))
 -- 
-2.43.0
+2.53.0
 

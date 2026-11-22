@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Shobek Attupurath <sattupurath@nvidia.com>
 Date: Tue, 5 Nov 2024 02:24:38 +0000
-Subject: [PATCH 004/240] NVIDIA: SAUCE: bt_usb: Disable RTL8852CE upstream
+Subject: [PATCH 004/239] NVIDIA: SAUCE: bt_usb: Disable RTL8852CE upstream
  driver
 
 Disable RTL8852CE upstream bluetooth driver detection to
@@ -19,7 +19,7 @@ GVS: buildbot_gerritrpt <buildbot_gerritrpt@nvidia.com>
 (cherry picked from commit 4fd847e5fc26bf6386537abf11ed797162418cb4)
 
 diff --git a/drivers/bluetooth/btusb.c b/drivers/bluetooth/btusb.c
-index b962f9e21c17a..17a9c5daa478b 100644
+index e8e8bdb76458d..8c7d0ac104687 100644
 --- a/drivers/bluetooth/btusb.c
 +++ b/drivers/bluetooth/btusb.c
 @@ -580,8 +580,7 @@ static const struct usb_device_id quirks_table[] = {
@@ -33,5 +33,5 @@ index b962f9e21c17a..17a9c5daa478b 100644
  						     BTUSB_WIDEBAND_SPEECH },
  	{ USB_DEVICE(0x13d3, 0x3612), .driver_info = BTUSB_REALTEK |
 -- 
-2.43.0
+2.53.0
 

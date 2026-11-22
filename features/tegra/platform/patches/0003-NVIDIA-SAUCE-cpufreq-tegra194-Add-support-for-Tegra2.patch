@@ -349,5 +349,5 @@ index 6fe8a3f9797a2..e25a51b60fd4e 100644
  };
  MODULE_DEVICE_TABLE(of, tegra194_cpufreq_of_match);
 -- 
-2.43.0
+2.53.0
 

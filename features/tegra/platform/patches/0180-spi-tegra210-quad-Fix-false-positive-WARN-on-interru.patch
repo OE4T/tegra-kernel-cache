@@ -69,5 +69,5 @@ index 0175480b1f9a4..33fa05b1da77b 100644
  
  				if (tqspi->is_curr_dma_xfer)
 -- 
-2.43.0
+2.53.0
 

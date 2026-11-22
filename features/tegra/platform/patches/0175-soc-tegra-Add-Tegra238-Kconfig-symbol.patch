@@ -31,5 +31,5 @@ index c0fc54c3cd35e..0a84bfd5c657c 100644
  	bool "NVIDIA Tegra241 SoC"
  	help
 -- 
-2.43.0
+2.53.0
 

@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Daniel Jurgens <danielj@nvidia.com>
 Date: Mon, 9 Feb 2026 16:20:02 +0000
-Subject: [PATCH 167/240] knvsci_ipc: Rename header from tegra_hv_nvscicom.h
+Subject: [PATCH 167/239] knvsci_ipc: Rename header from tegra_hv_nvscicom.h
 
 Rename the NvSci IPC header and API:
 - include/soc/tegra/virt/tegra_hv_nvscicom.h -> knvsci_ipc.h
@@ -318,5 +318,5 @@ index 71e8ba502edc5..0000000000000
 -
 -#endif /* __TEGRA_HV_NVSCICOM_H */
 -- 
-2.43.0
+2.53.0
 

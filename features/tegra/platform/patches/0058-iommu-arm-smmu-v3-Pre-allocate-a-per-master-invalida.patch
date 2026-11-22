@@ -29,7 +29,7 @@ Signed-off-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 37b9fd62cf930..18f4878ac6c76 100644
+index 4b55e69197a59..d9c5847096f5b 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -3789,12 +3789,22 @@ static int arm_smmu_init_sid_strtab(struct arm_smmu_device *smmu, u32 sid)
@@ -131,5 +131,5 @@ index ce2665034374d..28a5d72a0fbf6 100644
  	/* Locked by the iommu core using the group mutex */
  	struct arm_smmu_ctx_desc_cfg	cd_table;
 -- 
-2.43.0
+2.53.0
 

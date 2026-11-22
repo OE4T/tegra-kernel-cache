@@ -164,5 +164,5 @@ index bc7dd562cf6b6..dcf3f109b6447 100644
  	if (np) {
  		sor->aux = drm_dp_aux_find_by_of_node(np);
 -- 
-2.43.0
+2.53.0
 

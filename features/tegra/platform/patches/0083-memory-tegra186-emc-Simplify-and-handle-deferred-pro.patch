@@ -48,5 +48,5 @@ index 00baa7ab89214..a0de80afe3e90 100644
  	platform_set_drvdata(pdev, emc);
  	emc->dev = &pdev->dev;
 -- 
-2.43.0
+2.53.0
 

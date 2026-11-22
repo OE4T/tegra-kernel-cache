@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Narayan Reddy <narayanr@nvidia.com>
 Date: Tue, 7 Sep 2021 00:16:03 +0530
-Subject: [PATCH 028/240] NVIDIA: SAUCE: net: phy: enable pause in realtek and
+Subject: [PATCH 028/239] NVIDIA: SAUCE: net: phy: enable pause in realtek and
  aquantia PHY
 
 Enable flow control support in aquantia and
@@ -284,5 +284,5 @@ index ef8c3b23bee88..ef8f365a6ee3d 100644
  
  static int rtl821x_suspend(struct phy_device *phydev)
 -- 
-2.43.0
+2.53.0
 

@@ -260,5 +260,5 @@ index 372f47e824d53..d07de04c0f337 100644
  	const struct tegra_mc_soc *soc;
  	unsigned long tick;
 -- 
-2.43.0
+2.53.0
 

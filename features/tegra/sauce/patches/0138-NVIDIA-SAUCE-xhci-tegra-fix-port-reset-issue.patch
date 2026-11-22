@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: EJ Hsu <ejh@nvidia.com>
 Date: Thu, 20 Mar 2025 06:53:20 +0000
-Subject: [PATCH 138/240] NVIDIA: SAUCE: xhci: tegra: fix port reset issue
+Subject: [PATCH 138/239] NVIDIA: SAUCE: xhci: tegra: fix port reset issue
 
 XHCI driver will dynamically power off UTMI pad for root hub ports
 entering suspend for power-saving.
@@ -151,5 +151,5 @@ index 6b6bba97385bf..5d5e115ec5ef7 100644
  			ports = rhub->ports;
  			portsc = xhci_portsc_readl(ports[port]);
 -- 
-2.43.0
+2.53.0
 

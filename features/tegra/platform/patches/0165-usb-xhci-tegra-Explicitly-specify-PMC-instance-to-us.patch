@@ -98,5 +98,5 @@ index 4620c2e23b887..c28e237f4deee 100644
  		err = tegra_xusb_powerdomain_init(&pdev->dev, tegra);
  		if (err)
 -- 
-2.43.0
+2.53.0
 

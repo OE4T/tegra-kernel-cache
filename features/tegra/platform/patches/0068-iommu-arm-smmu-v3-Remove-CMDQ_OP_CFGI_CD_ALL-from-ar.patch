@@ -17,7 +17,7 @@ Tested-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index fa0f74fc82c1b..b6d574a8fcd64 100644
+index bd4d883d2b12f..23beeb4543400 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -289,9 +289,6 @@ static int arm_smmu_cmdq_build_cmd(struct arm_smmu_cmd *cmd_out,
@@ -31,5 +31,5 @@ index fa0f74fc82c1b..b6d574a8fcd64 100644
  		/* Cover the entire SID range */
  		cmd[1] |= FIELD_PREP(CMDQ_CFGI_1_RANGE, 31);
 -- 
-2.43.0
+2.53.0
 

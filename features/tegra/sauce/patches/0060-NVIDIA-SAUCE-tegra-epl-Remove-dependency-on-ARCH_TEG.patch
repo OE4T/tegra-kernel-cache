@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Rahul Bedarkar <rabedarkar@nvidia.com>
 Date: Thu, 3 Nov 2022 11:16:28 +0000
-Subject: [PATCH 060/240] NVIDIA: SAUCE: tegra-epl: Remove dependency on
+Subject: [PATCH 060/239] NVIDIA: SAUCE: tegra-epl: Remove dependency on
  ARCH_TEGRA_234_SOC
 
 Remove dependency on ARCH_TEGRA_234_SOC config symbol. DT compatible
@@ -30,5 +30,5 @@ index d8f93678d183e..404281dc1e6eb 100644
  	  The tegra-epl driver provides interface for reporting software detected
  	  errors to Functional Safety Island (FSI) via HSP mailbox or MISC EC
 -- 
-2.43.0
+2.53.0
 

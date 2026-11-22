@@ -17,7 +17,7 @@ Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
 (cherry picked from commit a2abd18e316ee2442631f0a60896b49dd8e9a80c)
 
 diff --git a/drivers/tty/serial/amba-pl011.c b/drivers/tty/serial/amba-pl011.c
-index e2136bc6a76c5..eafed96bae44f 100644
+index 6a1f53e9e7481..0b1a91ed73310 100644
 --- a/drivers/tty/serial/amba-pl011.c
 +++ b/drivers/tty/serial/amba-pl011.c
 @@ -218,6 +218,28 @@ static struct vendor_data vendor_st = {
@@ -49,7 +49,7 @@ index e2136bc6a76c5..eafed96bae44f 100644
  /* Deals with DMA transactions */
  
  struct pl011_dmabuf {
-@@ -3163,6 +3185,11 @@ static const struct amba_id pl011_ids[] = {
+@@ -3188,6 +3210,11 @@ static const struct amba_id pl011_ids[] = {
  		.mask	= 0x00ffffff,
  		.data	= &vendor_st,
  	},
@@ -62,5 +62,5 @@ index e2136bc6a76c5..eafed96bae44f 100644
  };
  
 -- 
-2.43.0
+2.53.0
 

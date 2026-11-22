@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Hiteshkumar Patel <hiteshkumarg@nvidia.com>
 Date: Thu, 16 Oct 2025 05:54:45 +0000
-Subject: [PATCH 014/240] NVIDIA: SAUCE: mailbox: tegra-hsp: Do not clear
+Subject: [PATCH 014/239] NVIDIA: SAUCE: mailbox: tegra-hsp: Do not clear
  interrupt routing at probe
 
 HSP interrupts are shared across firmware & OS. Currently, if a
@@ -49,5 +49,5 @@ index 4abcf77ae22b7..fda5dbf95604d 100644
  		if (default_si == hsp->num_si)
  			default_si = i;
 -- 
-2.43.0
+2.53.0
 

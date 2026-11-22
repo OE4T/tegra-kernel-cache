@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Daniel Kudrow <dkudrow@nvidia.com>
 Date: Wed, 30 Apr 2025 16:50:50 +0000
-Subject: [PATCH 092/240] NVIDIA: SAUCE: hvc_sysfs: update trace hypercall
+Subject: [PATCH 092/239] NVIDIA: SAUCE: hvc_sysfs: update trace hypercall
  wrappers
 
 Simplify the hypercalls wrappers for getting and setting the profiler
@@ -92,5 +92,5 @@ index bd73c57e85c8a..18fb0bb8e582e 100644
  }
  
 -- 
-2.43.0
+2.53.0
 

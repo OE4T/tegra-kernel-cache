@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Prasun Kumar <prasunk@nvidia.com>
 Date: Thu, 2 Jan 2025 12:27:03 +0530
-Subject: [PATCH 078/240] NVIDIA: SAUCE: hsierrrptinj: Update I2C instances
+Subject: [PATCH 078/239] NVIDIA: SAUCE: hsierrrptinj: Update I2C instances
 
 Update the number of I2C instances to support error reporting.
 
@@ -49,5 +49,5 @@ index 3249832fea52d..053f687a0b4f8 100644
  /* This directory entry will point to `/sys/kernel/debug/tegra_hsierrrptinj`. */
  static struct dentry *hsierrrptinj_debugfs_root;
 -- 
-2.43.0
+2.53.0
 

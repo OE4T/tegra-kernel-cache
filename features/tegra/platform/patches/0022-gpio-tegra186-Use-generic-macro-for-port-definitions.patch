@@ -172,5 +172,5 @@ index 4d3db6e06eeb2..7ea541d6d5377 100644
  static const struct tegra_gpio_port tegra256_main_ports[] = {
  	TEGRA256_MAIN_GPIO_PORT(A, 0, 0, 8),
 -- 
-2.43.0
+2.53.0
 

@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Aniruddha Rao <anrao@nvidia.com>
 Date: Mon, 27 Jul 2020 12:22:27 +0530
-Subject: [PATCH 127/240] NVIDIA: SAUCE: mmc: tegra: use gpio for voltage
+Subject: [PATCH 127/239] NVIDIA: SAUCE: mmc: tegra: use gpio for voltage
  switching on fpga
 
 Use dt property "nvidia,voltage-switch-gpio" parsed from DT
@@ -93,5 +93,5 @@ index ce94d23ca00a4..977bd519acbfa 100644
  	if (rc)
  		goto err_add_host;
 -- 
-2.43.0
+2.53.0
 

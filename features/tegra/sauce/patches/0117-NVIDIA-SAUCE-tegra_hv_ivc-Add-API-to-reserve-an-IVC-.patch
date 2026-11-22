@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Daniel Jurgens <danielj@nvidia.com>
 Date: Sat, 10 Jan 2026 04:11:49 +0000
-Subject: [PATCH 117/240] NVIDIA: SAUCE: tegra_hv_ivc: Add API to reserve an
+Subject: [PATCH 117/239] NVIDIA: SAUCE: tegra_hv_ivc: Add API to reserve an
  IVC queue
 
 There is a new driver to handle nvscicom queues. In order to prevent
@@ -157,5 +157,5 @@ index 2825a39930c8c..035d2546d28d7 100644
   * @brief          Initialize IVC layout structure
   * @param[in,out]  layout Pointer to layout structure to initialize
 -- 
-2.43.0
+2.53.0
 

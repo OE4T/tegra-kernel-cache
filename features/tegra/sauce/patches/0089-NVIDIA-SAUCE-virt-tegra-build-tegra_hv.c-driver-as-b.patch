@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Manish Bhardwaj <mbhardwaj@nvidia.com>
 Date: Wed, 21 Aug 2024 14:16:43 +0000
-Subject: [PATCH 089/240] NVIDIA: SAUCE: virt: tegra: build tegra_hv.c driver
+Subject: [PATCH 089/239] NVIDIA: SAUCE: virt: tegra: build tegra_hv.c driver
  as built-in driver
 
 skip building tegra_hv driver for oot kernel from
@@ -2078,5 +2078,5 @@ index 0000000000000..e735b6f172495
 +#define SYS_SUSPEND_COMPLETE_CMD	CREATE_CMD(SYSTEM_SUSPEND_COMPLETE, 0)
 +#endif /* _TEGRA_HV_SYSMGR_H */
 -- 
-2.43.0
+2.53.0
 

@@ -54,5 +54,5 @@ index 03ebab6fbe68f..f71265b303b97 100644
  	emc->provider.get_bw = tegra186_emc_icc_get_init_bw;
  
 -- 
-2.43.0
+2.53.0
 

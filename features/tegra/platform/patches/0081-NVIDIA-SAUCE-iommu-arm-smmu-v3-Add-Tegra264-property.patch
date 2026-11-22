@@ -18,7 +18,7 @@ Change-Id: Ifa63d0d5f13b997b7f9d5ce5623b7a20a234592a
 Signed-off-by: Jon Hunter <jonathanh@nvidia.com>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index a6e706624eeb8..dd5eef84aedc4 100644
+index 239ef11de17a6..52a7c78e9dca2 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -5339,6 +5339,9 @@ static int arm_smmu_device_dt_probe(struct platform_device *pdev,
@@ -32,5 +32,5 @@ index a6e706624eeb8..dd5eef84aedc4 100644
  
  	return ret;
 -- 
-2.43.0
+2.53.0
 

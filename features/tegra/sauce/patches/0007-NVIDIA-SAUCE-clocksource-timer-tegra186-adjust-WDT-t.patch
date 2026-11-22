@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Pohsun Su <pohsuns@nvidia.com>
 Date: Wed, 21 Feb 2024 16:54:34 +0800
-Subject: [PATCH 007/240] NVIDIA: SAUCE: clocksource: timer-tegra186: adjust
+Subject: [PATCH 007/239] NVIDIA: SAUCE: clocksource: timer-tegra186: adjust
  WDT timing
 
 This change disables WDT later on suspend and enables WDT earlier on
@@ -38,5 +38,5 @@ index bfe16d2d5104e..e05dd5477fcd7 100644
  static const struct tegra186_timer_soc tegra186_timer = {
  	.num_timers = 10,
 -- 
-2.43.0
+2.53.0
 

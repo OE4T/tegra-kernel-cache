@@ -66,5 +66,5 @@ index ec364dda9f754..9ec033d539e9a 100644
  			dev_err(&pdev->dev,
  				"unable to register reboot notifier, %d\n",
 -- 
-2.43.0
+2.53.0
 

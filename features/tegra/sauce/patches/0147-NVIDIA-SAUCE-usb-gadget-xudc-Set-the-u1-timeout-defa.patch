@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Wayne Chang <waynec@nvidia.com>
 Date: Fri, 22 Sep 2023 19:45:51 +0800
-Subject: [PATCH 147/240] NVIDIA: SAUCE: usb: gadget: xudc: Set the u1 timeout
+Subject: [PATCH 147/239] NVIDIA: SAUCE: usb: gadget: xudc: Set the u1 timeout
  default value to 0xff
 
 The default value of u1 timeout shall be set to 0xff
@@ -30,5 +30,5 @@ index 73497ac46a95c..01567a9f2eb93 100644
  					val &= ~PORTPM_U1E;
  			}
 -- 
-2.43.0
+2.53.0
 

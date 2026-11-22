@@ -16,7 +16,7 @@ Signed-off-by: Will Deacon <will@kernel.org>
 (cherry picked from commit ea69dc4e207b09fb9adb6dab1901739d64853090)
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 33294bb4de022..e0de38d601c98 100644
+index 8f26fad4c83b1..ef9f5fad4f258 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -4640,6 +4640,35 @@ static int arm_smmu_device_hw_probe(struct arm_smmu_device *smmu)
@@ -66,5 +66,5 @@ index 33294bb4de022..e0de38d601c98 100644
  }
  
 -- 
-2.43.0
+2.53.0
 

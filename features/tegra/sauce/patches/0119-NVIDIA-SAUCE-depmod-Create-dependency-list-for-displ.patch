@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Yogish Kulkarni <yogishk@nvidia.com>
 Date: Tue, 31 Oct 2023 20:18:22 +0530
-Subject: [PATCH 119/240] NVIDIA: SAUCE: depmod: Create dependency list for
+Subject: [PATCH 119/239] NVIDIA: SAUCE: depmod: Create dependency list for
  display modules
 
 Create modules.dep and modules.dep.bin for opensrc and closedsrc
@@ -52,5 +52,5 @@ index 3c34fecacbc82..179935291705a 100755
 +	exec "$DEPMOD" "$@" "$KERNELRELEASE"
 +fi
 -- 
-2.43.0
+2.53.0
 

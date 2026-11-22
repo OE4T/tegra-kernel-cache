@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Wayne Chang <waynec@nvidia.com>
 Date: Mon, 27 Oct 2025 02:37:59 +0000
-Subject: [PATCH 141/240] NVIDIA: SAUCE: usb: xhci: Check PSIM value to
+Subject: [PATCH 141/239] NVIDIA: SAUCE: usb: xhci: Check PSIM value to
  determine USB 3.2 Gen rate
 
 The current implementation assumes all USB 3.2 (xHCI minor_rev == 2)
@@ -35,10 +35,10 @@ GVS: buildbot_gerritrpt <buildbot_gerritrpt@nvidia.com>
 (cherry picked from commit c9281038797f8b5b356137a0ec8a96840735a6a3)
 
 diff --git a/drivers/usb/host/xhci.c b/drivers/usb/host/xhci.c
-index 14eeb16f668b2..e862112926c8e 100644
+index b894ba988a3d9..28fedf365c8ca 100644
 --- a/drivers/usb/host/xhci.c
 +++ b/drivers/usb/host/xhci.c
-@@ -5411,11 +5411,58 @@ static void xhci_hcd_init_usb3_data(struct xhci_hcd *xhci, struct usb_hcd *hcd)
+@@ -5412,11 +5412,58 @@ static void xhci_hcd_init_usb3_data(struct xhci_hcd *xhci, struct usb_hcd *hcd)
  
  	switch (minor_rev) {
  	case 2:
@@ -98,5 +98,5 @@ index 14eeb16f668b2..e862112926c8e 100644
  	case 1:
  		hcd->speed = HCD_USB31;
 -- 
-2.43.0
+2.53.0
 

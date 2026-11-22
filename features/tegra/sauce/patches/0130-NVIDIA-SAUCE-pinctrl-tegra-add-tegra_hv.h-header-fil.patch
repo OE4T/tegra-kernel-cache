@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Manish Bhardwaj <mbhardwaj@nvidia.com>
 Date: Wed, 14 Jan 2026 04:55:59 +0000
-Subject: [PATCH 130/240] NVIDIA: SAUCE: pinctrl: tegra: add tegra_hv.h header
+Subject: [PATCH 130/239] NVIDIA: SAUCE: pinctrl: tegra: add tegra_hv.h header
  file
 
 Previously, tegra_hv.c driver was having hypervisor
@@ -46,5 +46,5 @@ index 2282a96af025c..8eacfe5898973 100644
  #include "../core.h"
  #include "../pinctrl-utils.h"
 -- 
-2.43.0
+2.53.0
 

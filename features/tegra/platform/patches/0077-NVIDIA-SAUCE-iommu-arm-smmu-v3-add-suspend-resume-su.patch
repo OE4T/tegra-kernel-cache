@@ -19,7 +19,7 @@ GVS: buildbot_gerritrpt <buildbot_gerritrpt@nvidia.com>
 (cherry picked from commit 69677a732a7de255ba8171aa86411a16352f60f2)
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 39beb44d461c1..ff5fff95c1fde 100644
+index 541a11a1c9c77..cd979234d867c 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -4880,12 +4880,6 @@ static int arm_smmu_device_reset(struct arm_smmu_device *smmu)
@@ -74,5 +74,5 @@ index 39beb44d461c1..ff5fff95c1fde 100644
  	},
  	.probe	= arm_smmu_device_probe,
 -- 
-2.43.0
+2.53.0
 

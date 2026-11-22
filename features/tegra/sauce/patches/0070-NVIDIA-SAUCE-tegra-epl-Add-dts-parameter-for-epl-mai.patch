@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Hiteshkumar Patel <hiteshkumarg@nvidia.com>
 Date: Fri, 5 Dec 2025 13:52:21 -0800
-Subject: [PATCH 070/240] NVIDIA: SAUCE: tegra-epl: Add dts parameter for epl
+Subject: [PATCH 070/239] NVIDIA: SAUCE: tegra-epl: Add dts parameter for epl
  mailbox timeout
 
 EPL mailbox timeout is different for L4T. So added dts parameter to
@@ -53,5 +53,5 @@ index 4dee455d2f58c..7787a99310669 100644
  
  	epl_hsp_v->tx.chan = mbox_request_channel_byname(&epl_hsp_v->tx.client,
 -- 
-2.43.0
+2.53.0
 

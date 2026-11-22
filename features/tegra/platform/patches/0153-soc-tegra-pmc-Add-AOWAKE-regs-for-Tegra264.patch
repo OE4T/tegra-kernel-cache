@@ -29,5 +29,5 @@ index 35d689577926d..090499a7a7ebe 100644
  
  static const char * const tegra264_reset_sources[] = {
 -- 
-2.43.0
+2.53.0
 

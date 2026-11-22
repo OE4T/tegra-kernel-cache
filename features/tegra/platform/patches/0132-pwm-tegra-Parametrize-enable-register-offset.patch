@@ -84,5 +84,5 @@ index 358c81cea05bd..b925ef9144110 100644
  
  static const struct of_device_id tegra_pwm_of_match[] = {
 -- 
-2.43.0
+2.53.0
 

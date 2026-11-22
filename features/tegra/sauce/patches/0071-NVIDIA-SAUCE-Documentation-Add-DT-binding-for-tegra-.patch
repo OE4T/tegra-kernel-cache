@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Rahul Bedarkar <rabedarkar@nvidia.com>
 Date: Fri, 2 Jan 2026 04:57:52 +0000
-Subject: [PATCH 071/240] NVIDIA: SAUCE:Documentation: Add DT binding for
+Subject: [PATCH 071/239] NVIDIA: SAUCE:Documentation: Add DT binding for
  tegra-epl driver
 
 JIRA FSIS-3376
@@ -144,5 +144,5 @@ index 0000000000000..4b2686157c1cf
 +     };
 +...
 -- 
-2.43.0
+2.53.0
 

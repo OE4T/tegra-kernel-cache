@@ -64,5 +64,5 @@ index ebfc25ebd81fb..2e03648fc0a38 100644
  	{ .compatible = "nvidia,tegra194-i2c", .data = &tegra194_i2c_hw, },
  	{ .compatible = "nvidia,tegra186-i2c", .data = &tegra186_i2c_hw, },
 -- 
-2.43.0
+2.53.0
 

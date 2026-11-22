@@ -632,5 +632,5 @@ index 172a48b56484a..e43ef14da1ee7 100644
 +	.num_interrupts = ARRAY_SIZE(tegra264_mc_irq_handlers),
  };
 -- 
-2.43.0
+2.53.0
 

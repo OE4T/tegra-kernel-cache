@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Wayne Chang <waynec@nvidia.com>
 Date: Thu, 14 Nov 2024 03:07:37 +0000
-Subject: [PATCH 160/240] NVIDIA: SAUCE: phy: tegra: xusb-tegra186: Fix and
+Subject: [PATCH 160/239] NVIDIA: SAUCE: phy: tegra: xusb-tegra186: Fix and
  extend fuse calibration handling
 
 The handling of the HS_TERM_RANGE_ADJ calibration was previously incorrect
@@ -214,5 +214,5 @@ index 2f2ad4d7a45d2..1b6e6955d942f 100644
  EXPORT_SYMBOL_GPL(tegra234_xusb_padctl_soc);
  
 -- 
-2.43.0
+2.53.0
 

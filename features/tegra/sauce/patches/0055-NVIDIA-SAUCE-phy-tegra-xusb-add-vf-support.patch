@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Henry Lin <henryl@nvidia.com>
 Date: Wed, 24 Apr 2024 12:03:25 +0000
-Subject: [PATCH 055/240] NVIDIA: SAUCE: phy: tegra: xusb: add vf support
+Subject: [PATCH 055/239] NVIDIA: SAUCE: phy: tegra: xusb: add vf support
 
 In virtualization environment, xusb padctl driver does not access
 clock, reset, supply regulator, and fuse calibration.
@@ -351,5 +351,5 @@ index 6ca51e0080ec0..bcb0e9ee3d468 100644
  					unsigned int port);
  int tegra_xusb_padctl_hsic_set_idle(struct tegra_xusb_padctl *padctl,
 -- 
-2.43.0
+2.53.0
 

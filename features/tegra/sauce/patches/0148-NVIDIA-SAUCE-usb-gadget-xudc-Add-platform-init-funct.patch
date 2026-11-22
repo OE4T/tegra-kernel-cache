@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: haotienh <haotienh@nvidia.com>
 Date: Thu, 8 Aug 2024 08:31:34 +0000
-Subject: [PATCH 148/240] NVIDIA: SAUCE: usb: gadget: xudc: Add platform init
+Subject: [PATCH 148/239] NVIDIA: SAUCE: usb: gadget: xudc: Add platform init
  functions
 
 Offsets and expected values of some registers for newer platforms are
@@ -250,5 +250,5 @@ index 01567a9f2eb93..3ed44e8cc7129 100644
  	tegra_xudc_init_event_ring(xudc);
  
 -- 
-2.43.0
+2.53.0
 

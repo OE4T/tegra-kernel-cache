@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Henry Lin <henryl@nvidia.com>
 Date: Fri, 3 May 2024 17:08:06 +0000
-Subject: [PATCH 088/240] NVIDIA: SAUCE: xhci: tegra: enable firmware log
+Subject: [PATCH 088/239] NVIDIA: SAUCE: xhci: tegra: enable firmware log
 
 enable XUSB fwlog
 
@@ -723,5 +723,5 @@ index bb8eee9914b86..c2ec725cfeecf 100644
  		tegra_xusb_powergate_partitions(tegra);
  	else {
 -- 
-2.43.0
+2.53.0
 

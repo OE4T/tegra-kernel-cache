@@ -124,5 +124,5 @@ index 7ea541d6d5377..83ecdc8769856 100644
  };
  MODULE_DEVICE_TABLE(acpi, tegra186_gpio_acpi_match);
 -- 
-2.43.0
+2.53.0
 

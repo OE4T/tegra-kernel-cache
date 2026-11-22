@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Mallikarjun Kasoju <mkasoju@nvidia.com>
 Date: Fri, 16 Aug 2024 09:22:55 +0000
-Subject: [PATCH 083/240] NVIDIA: SAUCE: scsi: ufs: Change the power sequence
+Subject: [PATCH 083/239] NVIDIA: SAUCE: scsi: ufs: Change the power sequence
  to LSx1->LSx2->HSx2
 
 Change the power sequence to LSx1->LSx2->HSx2
@@ -15,10 +15,10 @@ Reviewed-by: Laxman Dewangan <ldewangan@nvidia.com>
 GVS: buildbot_gerritrpt <buildbot_gerritrpt@nvidia.com>
 
 diff --git a/drivers/ufs/core/ufshcd.c b/drivers/ufs/core/ufshcd.c
-index bf567920cc3da..beaf6d92802c3 100644
+index d30910b52343c..8149fe56fad30 100644
 --- a/drivers/ufs/core/ufshcd.c
 +++ b/drivers/ufs/core/ufshcd.c
-@@ -4706,7 +4706,27 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
+@@ -4711,7 +4711,27 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
  	 * - PA_TXGEAR, PA_ACTIVETXDATALANES, PA_TXTERMINATION,
  	 * - PA_HSSERIES
  	 */
@@ -46,7 +46,7 @@ index bf567920cc3da..beaf6d92802c3 100644
  	if (pwr_mode->pwr_rx == FASTAUTO_MODE ||
  			pwr_mode->pwr_rx == FAST_MODE)
  		ufshcd_dme_set(hba, UIC_ARG_MIB(PA_RXTERMINATION), true);
-@@ -4758,23 +4778,27 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
+@@ -4763,23 +4783,27 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
  		return ret;
  	}
  
@@ -105,5 +105,5 @@ index a829db5510808..241fee3a328bb 100644
  
  enum ufshcd_caps {
 -- 
-2.43.0
+2.53.0
 

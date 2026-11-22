@@ -211,5 +211,5 @@ index 8e101f1309848..35d689577926d 100644
  
  static const char * const tegra234_reset_sources[] = {
 -- 
-2.43.0
+2.53.0
 

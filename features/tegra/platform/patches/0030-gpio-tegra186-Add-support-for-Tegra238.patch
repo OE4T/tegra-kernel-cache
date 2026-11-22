@@ -105,5 +105,5 @@ index fb26402b6c473..58e0186c701d1 100644
  		.compatible = "nvidia,tegra256-gpio",
  		.data = &tegra256_main_soc
 -- 
-2.43.0
+2.53.0
 

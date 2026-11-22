@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Sing-Han Chen <singhanc@nvidia.com>
 Date: Wed, 17 Jul 2024 18:41:33 +0000
-Subject: [PATCH 146/240] NVIDIA: SAUCE: usb: gadget: xudc: Enable u1/u2 for
+Subject: [PATCH 146/239] NVIDIA: SAUCE: usb: gadget: xudc: Enable u1/u2 for
  Tegra264
 
 This change enable u1/u2 support for T264
@@ -29,5 +29,5 @@ index e1e24ea97e3ab..73497ac46a95c 100644
  	.invalid_seq_num = false,
  	.pls_quirk = false,
 -- 
-2.43.0
+2.53.0
 

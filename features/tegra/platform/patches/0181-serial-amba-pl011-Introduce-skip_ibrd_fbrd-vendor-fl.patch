@@ -18,7 +18,7 @@ Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
 (cherry picked from commit 42157639ddc797053e0f16e6fe0f6b64034fe559)
 
 diff --git a/drivers/tty/serial/amba-pl011.c b/drivers/tty/serial/amba-pl011.c
-index 4b213d0c61336..ad4740afb7219 100644
+index 20d2a8612cbcb..f830a9dcdfc5c 100644
 --- a/drivers/tty/serial/amba-pl011.c
 +++ b/drivers/tty/serial/amba-pl011.c
 @@ -114,6 +114,7 @@ struct vendor_data {
@@ -29,7 +29,7 @@ index 4b213d0c61336..ad4740afb7219 100644
  
  	unsigned int (*get_fifosize)(struct amba_device *dev);
  };
-@@ -2135,11 +2136,6 @@ pl011_set_termios(struct uart_port *port, struct ktermios *termios,
+@@ -2137,11 +2138,6 @@ pl011_set_termios(struct uart_port *port, struct ktermios *termios,
  		uap->dmarx.poll_rate = DIV_ROUND_UP(10000000, baud);
  #endif
  
@@ -41,7 +41,7 @@ index 4b213d0c61336..ad4740afb7219 100644
  	switch (termios->c_cflag & CSIZE) {
  	case CS5:
  		lcr_h = UART01x_LCRH_WLEN_5;
-@@ -2210,21 +2206,28 @@ pl011_set_termios(struct uart_port *port, struct ktermios *termios,
+@@ -2212,21 +2208,28 @@ pl011_set_termios(struct uart_port *port, struct ktermios *termios,
  			old_cr &= ~ST_UART011_CR_OVSFACT;
  	}
  
@@ -84,7 +84,7 @@ index 4b213d0c61336..ad4740afb7219 100644
  
  	/*
  	 * ----------v----------v----------v----------v-----
-@@ -2394,6 +2397,7 @@ static void pl011_console_get_options(struct uart_amba_port *uap, int *baud,
+@@ -2419,6 +2422,7 @@ static void pl011_console_get_options(struct uart_amba_port *uap, int *baud,
  				      int *parity, int *bits)
  {
  	unsigned int lcr_h, ibrd, fbrd;
@@ -92,7 +92,7 @@ index 4b213d0c61336..ad4740afb7219 100644
  
  	if (!(pl011_read(uap, REG_CR) & UART01x_CR_UARTEN))
  		return;
-@@ -2413,10 +2417,15 @@ static void pl011_console_get_options(struct uart_amba_port *uap, int *baud,
+@@ -2438,10 +2442,15 @@ static void pl011_console_get_options(struct uart_amba_port *uap, int *baud,
  	else
  		*bits = 8;
  
@@ -112,5 +112,5 @@ index 4b213d0c61336..ad4740afb7219 100644
  	if (uap->vendor->oversampling &&
  	    (pl011_read(uap, REG_CR) & ST_UART011_CR_OVSFACT))
 -- 
-2.43.0
+2.53.0
 

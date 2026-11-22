@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Ninad Malwade <nmalwade@nvidia.com>
 Date: Mon, 19 Aug 2024 15:52:55 +0800
-Subject: [PATCH 125/240] NVIDIA: SAUCE: tegra: sdhci: do not apply prod
+Subject: [PATCH 125/239] NVIDIA: SAUCE: tegra: sdhci: do not apply prod
  settings during reset call
 
 Do not apply general "prod" during reset call
@@ -38,5 +38,5 @@ index cecfc691b8c7c..ce94d23ca00a4 100644
  
  	misc_ctrl = sdhci_readl(host, SDHCI_TEGRA_VENDOR_MISC_CTRL);
 -- 
-2.43.0
+2.53.0
 

@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Revanth Kumar Uppala <ruppala@nvidia.com>
 Date: Tue, 20 Sep 2022 12:33:12 +0530
-Subject: [PATCH 034/240] NVIDIA: SAUCE: net: phy: aqr113c: Read WOL status
+Subject: [PATCH 034/239] NVIDIA: SAUCE: net: phy: aqr113c: Read WOL status
  register.
 
 Issue: In case of WOL disable, WOL status
@@ -49,5 +49,5 @@ index b828dd12f9c2f..825deeb902098 100644
  }
  
 -- 
-2.43.0
+2.53.0
 

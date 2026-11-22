@@ -33,7 +33,7 @@ index 80b56d1501b14..c1eb2ae2023ff 100644
  
  	ret = xa_alloc(&arm_smmu_asid_xa, &asid, smmu_domain,
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index e0de38d601c98..2120957a03a7d 100644
+index ef9f5fad4f258..d500b328039e5 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -3133,6 +3133,9 @@ static int arm_smmu_attach_dev(struct iommu_domain *domain, struct device *dev,
@@ -59,5 +59,5 @@ index d65bbda8aac3b..026b1145b0bb0 100644
  
  struct arm_smmu_domain {
 -- 
-2.43.0
+2.53.0
 

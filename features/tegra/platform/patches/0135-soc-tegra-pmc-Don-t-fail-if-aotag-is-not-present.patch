@@ -40,5 +40,5 @@ index 911085d8a04b8..28c4c4193bb4e 100644
  		/* "scratch" is an optional aperture */
  		res = platform_get_resource_byname(pdev, IORESOURCE_MEM,
 -- 
-2.43.0
+2.53.0
 

@@ -149,5 +149,5 @@ index 369af166c5045..b49d524f9eff2 100644
  
  		if (tqspi->tx_status ||  tqspi->rx_status) {
 -- 
-2.43.0
+2.53.0
 

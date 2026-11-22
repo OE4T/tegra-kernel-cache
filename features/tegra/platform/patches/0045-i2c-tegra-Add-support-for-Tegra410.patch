@@ -103,5 +103,5 @@ index 9a46e51e6e3d4..8b7b0e508ce57 100644
  };
  MODULE_DEVICE_TABLE(acpi, tegra_i2c_acpi_match);
 -- 
-2.43.0
+2.53.0
 

@@ -12,7 +12,7 @@ Reviewed-by: Jason Gunthorpe <jgg@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 0ccfbb85a85c7..d09f03af21b05 100644
+index 25b21f1ee32df..1f88cec076dc0 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -1128,7 +1128,7 @@ static inline int arm_smmu_invs_iter_next_cmp(struct arm_smmu_invs *invs_l,
@@ -56,5 +56,5 @@ index c54b95d05a9dc..47c5e1f12631b 100644
   * @rcu: rcu head for kfree_rcu()
   * @inv: flexible invalidation array
 -- 
-2.43.0
+2.53.0
 

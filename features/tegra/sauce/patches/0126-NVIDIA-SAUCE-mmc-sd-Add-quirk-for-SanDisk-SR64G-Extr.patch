@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Prathamesh Shete <pshete@nvidia.com>
 Date: Tue, 1 Jul 2025 04:56:17 +0000
-Subject: [PATCH 126/240] NVIDIA: SAUCE: mmc: sd: Add quirk for SanDisk SR64G
+Subject: [PATCH 126/239] NVIDIA: SAUCE: mmc: sd: Add quirk for SanDisk SR64G
  Extreme Pro power off notify timeout
 
 SanDisk SR64G Extreme Pro cards intermittently timeout during power off
@@ -62,5 +62,5 @@ index 6f727b4a60a52..54901102b17f7 100644
  };
  
 -- 
-2.43.0
+2.53.0
 

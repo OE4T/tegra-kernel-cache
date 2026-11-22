@@ -28,10 +28,10 @@ Link: https://patch.msgid.link/20251217154529.377586-2-nirmoyd@nvidia.com
 (cherry picked from commit 550a190494a0d3e933dd6f3b2e9c430f94a30a8c)
 
 diff --git a/drivers/pci/quirks.c b/drivers/pci/quirks.c
-index e8067ff59e2a5..f81b24953afbf 100644
+index 812b01d24fc47..550c4bae031a6 100644
 --- a/drivers/pci/quirks.c
 +++ b/drivers/pci/quirks.c
-@@ -4472,6 +4472,16 @@ DECLARE_PCI_FIXUP_HEADER(PCI_VENDOR_ID_BROADCOM, 0x9000,
+@@ -4496,6 +4496,16 @@ DECLARE_PCI_FIXUP_HEADER(PCI_VENDOR_ID_BROADCOM, 0x9000,
  DECLARE_PCI_FIXUP_HEADER(PCI_VENDOR_ID_BROADCOM, 0x9084,
  				quirk_bridge_cavm_thrx2_pcie_root);
  
@@ -62,7 +62,7 @@ index 705ab725321a8..7fd7b78c8a2da 100644
  					 PCI_DEVID(tmp->subordinate->number,
  						   PCI_DEVFN(0, 0)), data);
 diff --git a/include/linux/pci.h b/include/linux/pci.h
-index 95c77e2a1d1f5..ea11e1153be6f 100644
+index 72d1ca12aaa8c..af12d7f065add 100644
 --- a/include/linux/pci.h
 +++ b/include/linux/pci.h
 @@ -260,6 +260,11 @@ enum pci_dev_flags {
@@ -78,5 +78,5 @@ index 95c77e2a1d1f5..ea11e1153be6f 100644
  
  enum pci_irq_reroute_variant {
 -- 
-2.43.0
+2.53.0
 

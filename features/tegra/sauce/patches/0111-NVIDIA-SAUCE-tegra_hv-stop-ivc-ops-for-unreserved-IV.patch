@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Manish Bhardwaj <mbhardwaj@nvidia.com>
 Date: Mon, 11 Aug 2025 09:25:39 +0000
-Subject: [PATCH 111/240] NVIDIA: SAUCE: tegra_hv: stop ivc ops for unreserved
+Subject: [PATCH 111/239] NVIDIA: SAUCE: tegra_hv: stop ivc ops for unreserved
  IVC queue
 
 till now driver was allowing the IVC ops for before
@@ -315,5 +315,5 @@ index c2ce088cbe964..9f38c60b1068f 100644
  	if (ivc->cookie_ops) {
  		ERR("reset unsupported with callbacks");
 -- 
-2.43.0
+2.53.0
 

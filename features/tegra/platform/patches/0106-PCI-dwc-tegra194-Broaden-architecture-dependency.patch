@@ -47,5 +47,5 @@ index 349d4657393c9..8375373322e4b 100644
  	select PCIE_DW_EP
  	select PHY_TEGRA194_P2U
 -- 
-2.43.0
+2.53.0
 

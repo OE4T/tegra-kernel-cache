@@ -72,5 +72,5 @@ index 9ec033d539e9a..cd7c557c886b5 100644
  		dev_err(&pdev->dev, "failed to register sys-off handler: %d\n",
  			err);
 -- 
-2.43.0
+2.53.0
 

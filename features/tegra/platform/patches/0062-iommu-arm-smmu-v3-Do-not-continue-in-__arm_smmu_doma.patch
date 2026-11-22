@@ -18,7 +18,7 @@ Reviewed-by: Jason Gunthorpe <jgg@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 8eacd3893cfea..0ccfbb85a85c7 100644
+index c6dbf3cce22d5..25b21f1ee32df 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -2689,7 +2689,7 @@ static void __arm_smmu_domain_inv_range(struct arm_smmu_invs *invs,
@@ -40,5 +40,5 @@ index 8eacd3893cfea..0ccfbb85a85c7 100644
  
  		/* Skip any trash entry in-between */
 -- 
-2.43.0
+2.53.0
 

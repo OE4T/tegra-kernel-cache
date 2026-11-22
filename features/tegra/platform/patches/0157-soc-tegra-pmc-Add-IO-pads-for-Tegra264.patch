@@ -132,5 +132,5 @@ index 50446ea0bebc0..590ae2eb7972c 100644
  	.init = tegra186_pmc_init,
  	.setup_irq_polarity = tegra186_pmc_setup_irq_polarity,
 -- 
-2.43.0
+2.53.0
 

@@ -19,7 +19,7 @@ Tested-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 9a8e15d3b6177..67458b168425e 100644
+index 17e44711368a1..51c8b9c807d5f 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -267,53 +267,6 @@ static int queue_remove_raw(struct arm_smmu_queue *q, u64 *ent)
@@ -360,5 +360,5 @@ index ac622857b4e5d..e88c5d507cad2 100644
  	union {
  		u64			val;
 -- 
-2.43.0
+2.53.0
 

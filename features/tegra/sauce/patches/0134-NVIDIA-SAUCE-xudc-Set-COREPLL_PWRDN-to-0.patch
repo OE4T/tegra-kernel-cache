@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: haotienh <haotienh@nvidia.com>
 Date: Tue, 30 Jul 2024 06:49:22 +0000
-Subject: [PATCH 134/240] NVIDIA: SAUCE: xudc: Set COREPLL_PWRDN to 0
+Subject: [PATCH 134/239] NVIDIA: SAUCE: xudc: Set COREPLL_PWRDN to 0
 
 The COREPLL_PWRDN bit can be 1 only if the device port is in
 disconnected/low-power state or is disabled.
@@ -81,5 +81,5 @@ index f90672c9d042c..5743d2ea36856 100644
  
  	clk_bulk_disable_unprepare(xudc->soc->num_clks, xudc->clks);
 -- 
-2.43.0
+2.53.0
 

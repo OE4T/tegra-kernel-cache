@@ -42,5 +42,5 @@ index 3010c4b17a9c9..59375cf4a9fa0 100644
  	.setup_hold_time_fast_mode = 0x02020202,
  	.setup_hold_time_fastplus_mode = 0x02020202,
 -- 
-2.43.0
+2.53.0
 

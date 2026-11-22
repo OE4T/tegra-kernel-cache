@@ -72,5 +72,5 @@ index 172063b51d442..8a330169d5311 100644
  };
  MODULE_DEVICE_TABLE(of, tegra_pwm_of_match);
 -- 
-2.43.0
+2.53.0
 

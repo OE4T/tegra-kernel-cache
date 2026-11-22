@@ -847,5 +847,5 @@ index 5d404d12ff192..9a46e51e6e3d4 100644
  
  static const struct of_device_id tegra_i2c_of_match[] = {
 -- 
-2.43.0
+2.53.0
 

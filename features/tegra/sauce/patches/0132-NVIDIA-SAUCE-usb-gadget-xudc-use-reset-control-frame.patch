@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Sing-Han Chen <singhanc@nvidia.com>
 Date: Thu, 2 Jun 2022 13:58:30 +0000
-Subject: [PATCH 132/240] NVIDIA: SAUCE: usb: gadget: xudc: use reset control
+Subject: [PATCH 132/239] NVIDIA: SAUCE: usb: gadget: xudc: use reset control
  framework for reset
 
 There is no XUSB powergating support for some internal platforms
@@ -235,5 +235,5 @@ index 7f7251c10e952..739f13d4de6e0 100644
  
  static const struct dev_pm_ops tegra_xudc_pm_ops = {
 -- 
-2.43.0
+2.53.0
 

@@ -29,5 +29,5 @@ index 11ecbd6a9b2a1..0cb7a705a5243 100644
  }
 +EXPORT_SYMBOL_GPL(tegra_pinctrl_probe);
 -- 
-2.43.0
+2.53.0
 

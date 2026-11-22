@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Sing-Han Chen <singhanc@nvidia.com>
 Date: Thu, 20 Jun 2024 06:11:39 +0000
-Subject: [PATCH 157/240] NVIDIA: SAUCE: phy: xusb: skip USB2 PAD tracking and
+Subject: [PATCH 157/239] NVIDIA: SAUCE: phy: xusb: skip USB2 PAD tracking and
  fuse
 
 The USB2 PAD tracking clock is not necessary a dedicated clock.
@@ -80,5 +80,5 @@ index 09cb98c273ce6..2b4a5f8271e1d 100644
  
  struct tegra_xusb_padctl {
 -- 
-2.43.0
+2.53.0
 

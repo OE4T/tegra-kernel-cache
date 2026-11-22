@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Sing-Han Chen <singhanc@nvidia.com>
 Date: Thu, 6 Apr 2023 16:51:06 +0800
-Subject: [PATCH 085/240] NVIDIA: SAUCE: usb: xhci-tegra: don't assign port
+Subject: [PATCH 085/239] NVIDIA: SAUCE: usb: xhci-tegra: don't assign port
  role by default
 
 For OTG port, don't set data role to host by default.
@@ -45,5 +45,5 @@ index c28e237f4deee..14268337415ad 100644
  			 * usb-phy is optional, continue if its not available.
  			 */
 -- 
-2.43.0
+2.53.0
 

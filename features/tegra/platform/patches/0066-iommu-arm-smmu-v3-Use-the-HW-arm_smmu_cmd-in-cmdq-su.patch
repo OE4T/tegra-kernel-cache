@@ -23,7 +23,7 @@ Tested-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index de3d7d51ec113..46dd72f7db108 100644
+index e5f9b28013d5c..43fcb63c486cc 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -920,31 +920,23 @@ int arm_smmu_cmdq_issue_cmdlist(struct arm_smmu_device *smmu,
@@ -187,5 +187,5 @@ index de3d7d51ec113..46dd72f7db108 100644
  
  	/* Event queue */
 -- 
-2.43.0
+2.53.0
 

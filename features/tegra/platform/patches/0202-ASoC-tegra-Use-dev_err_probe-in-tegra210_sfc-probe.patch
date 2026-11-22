@@ -30,5 +30,5 @@ index 24498efc39b63..30afea74e066e 100644
  	pm_runtime_enable(&pdev->dev);
  
 -- 
-2.43.0
+2.53.0
 

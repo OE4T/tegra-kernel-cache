@@ -26,5 +26,5 @@ index 9cdbd8ba94be0..f2282d4fc860d 100644
   */
  struct tegra_pmc {
 -- 
-2.43.0
+2.53.0
 

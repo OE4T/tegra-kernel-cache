@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Sing-Han Chen <singhanc@nvidia.com>
 Date: Sun, 15 Oct 2023 15:00:51 +0000
-Subject: [PATCH 087/240] NVIDIA: SAUCE: usb: xhci: tegra: use reset control
+Subject: [PATCH 087/239] NVIDIA: SAUCE: usb: xhci: tegra: use reset control
  framework for reset
 
 There is no XUSB powergating support for some internal platforms
@@ -211,5 +211,5 @@ index 36533bab4d42a..bb8eee9914b86 100644
  
  static const struct of_device_id tegra_xusb_of_match[] = {
 -- 
-2.43.0
+2.53.0
 

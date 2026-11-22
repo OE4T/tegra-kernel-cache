@@ -91,5 +91,5 @@ index 8a330169d5311..358c81cea05bd 100644
  	pm_runtime_put_sync(pwmchip_parent(chip));
  }
 -- 
-2.43.0
+2.53.0
 

@@ -69,5 +69,5 @@ index b2890484b7c34..abac0221d6e4b 100644
  	struct completion decode_completion;
  	struct clk *clk;
 -- 
-2.43.0
+2.53.0
 

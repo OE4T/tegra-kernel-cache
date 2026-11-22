@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: EJ Hsu <ejh@nvidia.com>
 Date: Fri, 13 May 2022 04:02:49 -0700
-Subject: [PATCH 086/240] NVIDIA: SAUCE: xhci: tegra: avoid usb access after
+Subject: [PATCH 086/239] NVIDIA: SAUCE: xhci: tegra: avoid usb access after
  shutdown
 
 During system shutdown, tegra_xusb_shutdown() will be called to
@@ -132,5 +132,5 @@ index 14268337415ad..36533bab4d42a 100644
  }
  
 -- 
-2.43.0
+2.53.0
 

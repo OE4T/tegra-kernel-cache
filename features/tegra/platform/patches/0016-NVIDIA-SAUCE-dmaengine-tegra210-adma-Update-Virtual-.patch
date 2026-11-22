@@ -34,5 +34,5 @@ index 812f64569e6d8..e2ddf24d3744f 100644
  		dev_err(tdc2dev(tdc), "failed to get interrupt for %s\n",
  			dma_chan_name(dc));
 -- 
-2.43.0
+2.53.0
 

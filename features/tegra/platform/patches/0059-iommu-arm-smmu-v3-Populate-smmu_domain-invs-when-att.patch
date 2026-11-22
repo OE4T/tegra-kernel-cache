@@ -44,7 +44,7 @@ Signed-off-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 18f4878ac6c76..f687cd27143b8 100644
+index d9c5847096f5b..80c05d3029228 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -3148,6 +3148,121 @@ static void arm_smmu_disable_iopf(struct arm_smmu_master *master,
@@ -405,5 +405,5 @@ index 28a5d72a0fbf6..9ab3a84981904 100644
  };
  
 -- 
-2.43.0
+2.53.0
 

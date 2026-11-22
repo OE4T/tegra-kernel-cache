@@ -35,5 +35,5 @@ index 07e16a379d128..2498383533188 100644
  		if (!IS_ENABLED(CONFIG_TEGRA20_APB_DMA)) {
  			dev_dbg(i2c_dev->dev, "APB DMA support not enabled\n");
 -- 
-2.43.0
+2.53.0
 

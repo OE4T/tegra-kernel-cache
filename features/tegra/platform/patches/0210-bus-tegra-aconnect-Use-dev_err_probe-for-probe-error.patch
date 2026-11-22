@@ -40,5 +40,5 @@ index 90e3b0a108161..9b2b227332b22 100644
  	dev_set_drvdata(&pdev->dev, aconnect);
  	pm_runtime_enable(&pdev->dev);
 -- 
-2.43.0
+2.53.0
 

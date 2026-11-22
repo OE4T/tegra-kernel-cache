@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Shubham Jain <shubhamj@nvidia.com>
 Date: Fri, 9 May 2025 13:19:57 +0000
-Subject: [PATCH 066/240] NVIDIA: SAUCE: tegra-epl: allow tegra-epl to be built
+Subject: [PATCH 066/239] NVIDIA: SAUCE: tegra-epl: allow tegra-epl to be built
  as module
 
 - updating kconfig file to allow tegra-epl to
@@ -106,5 +106,5 @@ index cd0447be1f748..1038f56712fbc 100644
   * @brief API to check if SW error can be reported via Misc EC
   *        by reading and checking Misc EC error status register value.
 -- 
-2.43.0
+2.53.0
 

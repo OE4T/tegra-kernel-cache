@@ -58,5 +58,5 @@ index 38ca190d4a22d..e73bae6cb23a3 100644
  
  static void __init psci_init_system_reset2(void)
 -- 
-2.43.0
+2.53.0
 

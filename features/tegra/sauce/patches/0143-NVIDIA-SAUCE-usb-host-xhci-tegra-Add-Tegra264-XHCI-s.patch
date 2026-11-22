@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Sing-Han Chen <singhanc@nvidia.com>
 Date: Mon, 27 May 2024 10:48:46 +0000
-Subject: [PATCH 143/240] NVIDIA: SAUCE: usb: host: xhci-tegra: Add Tegra264
+Subject: [PATCH 143/239] NVIDIA: SAUCE: usb: host: xhci-tegra: Add Tegra264
  XHCI support
 
 This commit adds Tegra264 XUSB host mode controller support.
@@ -60,5 +60,5 @@ index ce3e91e4d808b..159afff5056e2 100644
  };
  MODULE_DEVICE_TABLE(of, tegra_xusb_of_match);
 -- 
-2.43.0
+2.53.0
 

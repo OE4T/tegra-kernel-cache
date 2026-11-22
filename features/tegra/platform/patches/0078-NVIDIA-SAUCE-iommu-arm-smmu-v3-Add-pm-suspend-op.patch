@@ -22,7 +22,7 @@ Reviewed-by: Pritesh Raithatha <praithatha@nvidia.com>
 (cherry picked from commit d4303ed2cb0d467bf1446a9dd6a5f35b1c9450d8)
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index ff5fff95c1fde..8d2d17e92d1b6 100644
+index cd979234d867c..ff270d6e5d92c 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -5584,13 +5584,32 @@ static int __maybe_unused arm_smmu_runtime_resume(struct device *dev)
@@ -60,5 +60,5 @@ index ff5fff95c1fde..8d2d17e92d1b6 100644
  
  static struct platform_driver arm_smmu_driver = {
 -- 
-2.43.0
+2.53.0
 
