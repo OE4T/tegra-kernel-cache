@@ -22,7 +22,7 @@ Reviewed-by: Sing-Han Chen <singhanc@nvidia.com>
 (cherry picked from commit f21d59ada4c11afa51b7fc89975568d5f48ae8cf)
 
 diff --git a/drivers/usb/gadget/function/f_mass_storage.c b/drivers/usb/gadget/function/f_mass_storage.c
-index 6970d0fa806b0..18523770caf3c 100644
+index 572015591b815..5756a3a945d69 100644
 --- a/drivers/usb/gadget/function/f_mass_storage.c
 +++ b/drivers/usb/gadget/function/f_mass_storage.c
 @@ -5,6 +5,7 @@
@@ -33,7 +33,7 @@ index 6970d0fa806b0..18523770caf3c 100644
   * All rights reserved.
   */
  
-@@ -1510,6 +1511,29 @@ static int wedge_bulk_in_endpoint(struct fsg_dev *fsg)
+@@ -1515,6 +1516,29 @@ static int wedge_bulk_in_endpoint(struct fsg_dev *fsg)
  	return rc;
  }
  
@@ -63,7 +63,7 @@ index 6970d0fa806b0..18523770caf3c 100644
  static int throw_away_data(struct fsg_common *common)
  {
  	struct fsg_buffhd	*bh, *bh2;
-@@ -2211,12 +2235,18 @@ static int received_cbw(struct fsg_dev *fsg, struct fsg_buffhd *bh)
+@@ -2216,12 +2240,18 @@ static int received_cbw(struct fsg_dev *fsg, struct fsg_buffhd *bh)
  		 * retain this state until the next reset, but there's
  		 * no way to tell the controller driver it should ignore
  		 * Clear-Feature(HALT) requests.
@@ -86,7 +86,7 @@ index 6970d0fa806b0..18523770caf3c 100644
  		set_bit(IGNORE_BULK_OUT, &fsg->atomic_bitflags);
  		return -EINVAL;
  	}
-@@ -2528,8 +2558,10 @@ static void handle_exception(struct fsg_common *common)
+@@ -2533,8 +2563,10 @@ static void handle_exception(struct fsg_common *common)
  		if (!fsg_is_set(common))
  			break;
  		if (test_and_clear_bit(IGNORE_BULK_OUT,

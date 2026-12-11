@@ -70,7 +70,7 @@ index 9e5be0eaa77f3..e6ca99941128a 100644
  	 * Parse dai->sysclk come from "clocks = <&xxx>"
  	 * (if system has common clock)
 diff --git a/sound/soc/soc-link.c b/sound/soc/soc-link.c
-index 02fd68f2e7028..8415173c7a0e8 100644
+index 50ff9ba3ac871..c097bea51b038 100644
 --- a/sound/soc/soc-link.c
 +++ b/sound/soc/soc-link.c
 @@ -50,6 +50,7 @@ int snd_soc_link_be_hw_params_fixup(struct snd_soc_pcm_runtime *rtd,

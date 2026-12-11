@@ -20,10 +20,10 @@ Reviewed-by: Laxman Dewangan <ldewangan@nvidia.com>
 GVS: Gerrit_Virtual_Submit <buildbot_gerritrpt@nvidia.com>
 
 diff --git a/drivers/spi/spi.c b/drivers/spi/spi.c
-index e103a003e6a65..adb18c3792122 100644
+index 0bb0a021a6594..eb06fb3cb8ebb 100644
 --- a/drivers/spi/spi.c
 +++ b/drivers/spi/spi.c
-@@ -2529,6 +2529,8 @@ static void of_register_spi_devices(struct spi_controller *ctlr)
+@@ -2525,6 +2525,8 @@ static void of_register_spi_devices(struct spi_controller *ctlr)
  	for_each_available_child_of_node(ctlr->dev.of_node, nc) {
  		if (of_node_test_and_set_flag(nc, OF_POPULATED))
  			continue;

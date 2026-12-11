@@ -19,7 +19,7 @@ Tested-by: Abhilash G <abhilashg@nvidia.com>
 Reviewed-by: Abhilash G <abhilashg@nvidia.com>
 
 diff --git a/MAINTAINERS b/MAINTAINERS
-index 1e9874cd260cf..9648de64fe455 100644
+index 9df4c39325ddb..a2e19babd1b13 100644
 --- a/MAINTAINERS
 +++ b/MAINTAINERS
 @@ -28459,3 +28459,11 @@ S:	Buried alive in reporters

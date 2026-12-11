@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Jason Gunthorpe <jgg@nvidia.com>
 Date: Wed, 13 May 2026 20:57:45 -0300
-Subject: [PATCH 069/217] iommu/arm-smmu-v3: Directly encode simple commands
+Subject: [PATCH 069/215] iommu/arm-smmu-v3: Directly encode simple commands
 
 Add make functions to build commands for
 
@@ -34,7 +34,7 @@ Tested-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 23beeb4543400..3573f03bc46d1 100644
+index bc31744f03fed..d666375045d94 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -276,23 +276,6 @@ static int arm_smmu_cmdq_build_cmd(struct arm_smmu_cmd *cmd_out,
@@ -258,7 +258,7 @@ index 23beeb4543400..3573f03bc46d1 100644
  
  	arm_smmu_cmdq_batch_submit(smmu, &cmds);
  }
-@@ -1857,17 +1825,10 @@ static void arm_smmu_ste_writer_sync_entry(struct arm_smmu_entry_writer *writer)
+@@ -1863,17 +1831,10 @@ static void arm_smmu_ste_writer_sync_entry(struct arm_smmu_entry_writer *writer)
  {
  	struct arm_smmu_ste_writer *ste_writer =
  		container_of(writer, struct arm_smmu_ste_writer, writer);
@@ -279,7 +279,7 @@ index 23beeb4543400..3573f03bc46d1 100644
  }
  
  static const struct arm_smmu_entry_writer_ops arm_smmu_ste_writer_ops = {
-@@ -1892,17 +1853,9 @@ static void arm_smmu_write_ste(struct arm_smmu_master *master, u32 sid,
+@@ -1898,17 +1859,9 @@ static void arm_smmu_write_ste(struct arm_smmu_master *master, u32 sid,
  	arm_smmu_write_entry(&ste_writer.writer, ste->data, target->data);
  
  	/* It's likely that we'll want to use the new STE soon */
@@ -300,7 +300,7 @@ index 23beeb4543400..3573f03bc46d1 100644
  }
  
  void arm_smmu_make_abort_ste(struct arm_smmu_ste *target)
-@@ -2327,22 +2280,10 @@ static void arm_smmu_handle_ppr(struct arm_smmu_device *smmu, u64 *evt)
+@@ -2333,22 +2286,10 @@ static void arm_smmu_handle_ppr(struct arm_smmu_device *smmu, u64 *evt)
  		 evt[0] & PRIQ_0_PERM_EXEC ? "X" : "",
  		 evt[1] & PRIQ_1_ADDR_MASK);
  
@@ -327,7 +327,7 @@ index 23beeb4543400..3573f03bc46d1 100644
  }
  
  static irqreturn_t arm_smmu_priq_thread(int irq, void *dev)
-@@ -3462,7 +3403,7 @@ static void arm_smmu_inv_flush_iotlb_tag(struct arm_smmu_inv *inv)
+@@ -3468,7 +3409,7 @@ static void arm_smmu_inv_flush_iotlb_tag(struct arm_smmu_inv *inv)
  
  	cmd.opcode = inv->nsize_opcode;
  	arm_smmu_cmdq_build_cmd(&hw_cmd, &cmd);
@@ -336,7 +336,7 @@ index 23beeb4543400..3573f03bc46d1 100644
  }
  
  /* Should be installed after arm_smmu_install_ste_for_dev() */
-@@ -4863,8 +4804,6 @@ static int arm_smmu_device_reset(struct arm_smmu_device *smmu)
+@@ -4875,8 +4816,6 @@ static int arm_smmu_device_reset(struct arm_smmu_device *smmu)
  {
  	int ret;
  	u32 reg, enables;
@@ -345,7 +345,7 @@ index 23beeb4543400..3573f03bc46d1 100644
  
  	/* Clear CR0 and sync (disables SMMU and queue processing) */
  	reg = readl_relaxed(smmu->base + ARM_SMMU_CR0);
-@@ -4911,20 +4850,16 @@ static int arm_smmu_device_reset(struct arm_smmu_device *smmu)
+@@ -4923,20 +4862,16 @@ static int arm_smmu_device_reset(struct arm_smmu_device *smmu)
  	}
  
  	/* Invalidate any cached configuration */

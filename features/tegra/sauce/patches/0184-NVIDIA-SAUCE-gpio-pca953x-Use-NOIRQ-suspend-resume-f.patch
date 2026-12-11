@@ -22,10 +22,10 @@ Reviewed-by: Laxman Dewangan <ldewangan@nvidia.com>
 Tested-by: Petlozu Pravareshwar <petlozup@nvidia.com>
 
 diff --git a/drivers/gpio/gpio-pca953x.c b/drivers/gpio/gpio-pca953x.c
-index 7ebc4f9662c91..c738e8801093b 100644
+index 99b7bc2629580..c4c93793e1531 100644
 --- a/drivers/gpio/gpio-pca953x.c
 +++ b/drivers/gpio/gpio-pca953x.c
-@@ -1446,7 +1446,7 @@ static int pca953x_resume(struct device *dev)
+@@ -1451,7 +1451,7 @@ static int pca953x_resume(struct device *dev)
  	return ret;
  }
  

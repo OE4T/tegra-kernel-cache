@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Ashish Mhetre <amhetre@nvidia.com>
 Date: Tue, 13 Jan 2026 05:49:33 +0000
-Subject: [PATCH 054/217] iommu/arm-smmu-v3: Add device-tree support for CMDQV
+Subject: [PATCH 054/215] iommu/arm-smmu-v3: Add device-tree support for CMDQV
  driver
 
 Add device tree support to the CMDQV driver to enable usage on Tegra264
@@ -16,10 +16,10 @@ Signed-off-by: Will Deacon <will@kernel.org>
 (cherry picked from commit ea69dc4e207b09fb9adb6dab1901739d64853090)
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 8f26fad4c83b1..ef9f5fad4f258 100644
+index 16aa7e7422c52..d618bd2bd828f 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-@@ -4640,6 +4640,35 @@ static int arm_smmu_device_hw_probe(struct arm_smmu_device *smmu)
+@@ -4652,6 +4652,35 @@ static int arm_smmu_device_hw_probe(struct arm_smmu_device *smmu)
  	return 0;
  }
  
@@ -55,7 +55,7 @@ index 8f26fad4c83b1..ef9f5fad4f258 100644
  #ifdef CONFIG_ACPI
  #ifdef CONFIG_TEGRA241_CMDQV
  static void acpi_smmu_dsdt_probe_tegra241_cmdqv(struct acpi_iort_node *node,
-@@ -4748,6 +4777,9 @@ static int arm_smmu_device_dt_probe(struct platform_device *pdev,
+@@ -4760,6 +4789,9 @@ static int arm_smmu_device_dt_probe(struct platform_device *pdev,
  	if (of_dma_is_coherent(dev->of_node))
  		smmu->features |= ARM_SMMU_FEAT_COHERENCY;
  

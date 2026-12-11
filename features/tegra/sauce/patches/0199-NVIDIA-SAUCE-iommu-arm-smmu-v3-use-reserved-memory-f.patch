@@ -27,7 +27,7 @@ Tested-by: Bharat Nihalani <bnihalani@nvidia.com>
 (cherry picked from commit 415c7fb8e350ea1d28d8955de03faf174f575d1b)
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 52a7c78e9dca2..c005907edadd9 100644
+index 1eb9dfd652b5b..ebfcc3c19a514 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -2,7 +2,8 @@
@@ -48,7 +48,7 @@ index 52a7c78e9dca2..c005907edadd9 100644
  #include <linux/pci.h>
  #include <linux/pci-ats.h>
  #include <linux/platform_device.h>
-@@ -5324,6 +5326,9 @@ static int arm_smmu_device_dt_probe(struct platform_device *pdev,
+@@ -5336,6 +5338,9 @@ static int arm_smmu_device_dt_probe(struct platform_device *pdev,
  	u32 cells;
  	int ret = -EINVAL;
  

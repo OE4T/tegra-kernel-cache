@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Ketan Patil <ketanp@nvidia.com>
 Date: Thu, 26 Feb 2026 16:31:14 +0000
-Subject: [PATCH 091/217] memory: tegra: Prepare for supporting multiple
+Subject: [PATCH 091/215] memory: tegra: Prepare for supporting multiple
  intmask registers
 
 Add a new structure for the intmask register e.g. MC_INTMASK_0 and
@@ -143,10 +143,10 @@ index 51bf844bee0bf..0a77f50a28769 100644
  	.resets = tegra124_mc_resets,
  	.num_resets = ARRAY_SIZE(tegra124_mc_resets),
 diff --git a/drivers/memory/tegra/tegra186.c b/drivers/memory/tegra/tegra186.c
-index 94cad76c52ac8..91d56165605f6 100644
+index b3c020009d3ad..c6e940b71aa62 100644
 --- a/drivers/memory/tegra/tegra186.c
 +++ b/drivers/memory/tegra/tegra186.c
-@@ -901,15 +901,23 @@ static const struct tegra_mc_client tegra186_mc_clients[] = {
+@@ -902,15 +902,23 @@ static const struct tegra_mc_client tegra186_mc_clients[] = {
  	},
  };
  

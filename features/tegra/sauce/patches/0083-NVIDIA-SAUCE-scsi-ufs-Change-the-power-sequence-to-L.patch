@@ -15,10 +15,10 @@ Reviewed-by: Laxman Dewangan <ldewangan@nvidia.com>
 GVS: buildbot_gerritrpt <buildbot_gerritrpt@nvidia.com>
 
 diff --git a/drivers/ufs/core/ufshcd.c b/drivers/ufs/core/ufshcd.c
-index d30910b52343c..8149fe56fad30 100644
+index 23c7a538ac1dc..02632435a5fd9 100644
 --- a/drivers/ufs/core/ufshcd.c
 +++ b/drivers/ufs/core/ufshcd.c
-@@ -4711,7 +4711,27 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
+@@ -4775,7 +4775,27 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
  	 * - PA_TXGEAR, PA_ACTIVETXDATALANES, PA_TXTERMINATION,
  	 * - PA_HSSERIES
  	 */
@@ -46,7 +46,7 @@ index d30910b52343c..8149fe56fad30 100644
  	if (pwr_mode->pwr_rx == FASTAUTO_MODE ||
  			pwr_mode->pwr_rx == FAST_MODE)
  		ufshcd_dme_set(hba, UIC_ARG_MIB(PA_RXTERMINATION), true);
-@@ -4763,23 +4783,27 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
+@@ -4827,23 +4847,27 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
  		return ret;
  	}
  

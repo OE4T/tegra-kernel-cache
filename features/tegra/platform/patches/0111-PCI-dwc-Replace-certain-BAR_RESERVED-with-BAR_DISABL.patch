@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Niklas Cassel <cassel@kernel.org>
 Date: Thu, 12 Mar 2026 14:02:34 +0100
-Subject: [PATCH 111/217] PCI: dwc: Replace certain BAR_RESERVED with
+Subject: [PATCH 111/215] PCI: dwc: Replace certain BAR_RESERVED with
  BAR_DISABLED in glue drivers
 
 Most DWC based EPC glue drivers that have BARs marked as BAR_RESERVED in
@@ -31,7 +31,7 @@ Signed-off-by: Jon Hunter <jonathanh@nvidia.com>
 Change-Id: I7ef92658f89e505015a52009504a9d1579a1321c
 
 diff --git a/drivers/pci/controller/dwc/pci-imx6.c b/drivers/pci/controller/dwc/pci-imx6.c
-index de09cc2a63112..76fb7a53dcf21 100644
+index 4235f1fb7b337..80f453d2851b0 100644
 --- a/drivers/pci/controller/dwc/pci-imx6.c
 +++ b/drivers/pci/controller/dwc/pci-imx6.c
 @@ -1423,18 +1423,18 @@ static int imx_pcie_ep_raise_irq(struct dw_pcie_ep *ep, u8 func_no,
@@ -83,10 +83,10 @@ index 25b8193ffbcf1..ca6527ea5562b 100644
  	.bar[BAR_1] = { .type = BAR_RESERVED, },
  	.bar[BAR_2] = { .type = BAR_RESIZABLE, },
 diff --git a/drivers/pci/controller/dwc/pcie-rcar-gen4.c b/drivers/pci/controller/dwc/pcie-rcar-gen4.c
-index 7e171526b1ded..858a5599f22ae 100644
+index 5877d6f6e88c8..812111c435bbd 100644
 --- a/drivers/pci/controller/dwc/pcie-rcar-gen4.c
 +++ b/drivers/pci/controller/dwc/pcie-rcar-gen4.c
-@@ -421,10 +421,10 @@ static int rcar_gen4_pcie_ep_raise_irq(struct dw_pcie_ep *ep, u8 func_no,
+@@ -477,10 +477,10 @@ static int rcar_gen4_pcie_ep_raise_irq(struct dw_pcie_ep *ep, u8 func_no,
  
  static const struct pci_epc_features rcar_gen4_pcie_epc_features = {
  	.msi_capable = true,

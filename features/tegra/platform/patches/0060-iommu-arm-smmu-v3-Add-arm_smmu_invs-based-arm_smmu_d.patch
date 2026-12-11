@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Nicolin Chen <nicolinc@nvidia.com>
 Date: Tue, 17 Mar 2026 00:59:22 -0700
-Subject: [PATCH 060/217] iommu/arm-smmu-v3: Add arm_smmu_invs based
+Subject: [PATCH 060/215] iommu/arm-smmu-v3: Add arm_smmu_invs based
  arm_smmu_domain_inv_range()
 
 Each smmu_domain now has an arm_smmu_invs that specifies the invalidation
@@ -29,10 +29,10 @@ Signed-off-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 80c05d3029228..53344f50e0c4b 100644
+index 73a753862012e..809aab9d34722 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-@@ -2596,23 +2596,19 @@ static void arm_smmu_tlb_inv_context(void *cookie)
+@@ -2602,23 +2602,19 @@ static void arm_smmu_tlb_inv_context(void *cookie)
  	arm_smmu_atc_inv_domain(smmu_domain, 0, 0);
  }
  
@@ -62,7 +62,7 @@ index 80c05d3029228..53344f50e0c4b 100644
  		num_pages = size >> tg;
  
  		/* Convert page size of 12,14,16 (log2) to 1,2,3 */
-@@ -2632,8 +2628,6 @@ static void __arm_smmu_tlb_inv_range(struct arm_smmu_cmdq_ent *cmd,
+@@ -2638,8 +2634,6 @@ static void __arm_smmu_tlb_inv_range(struct arm_smmu_cmdq_ent *cmd,
  			num_pages++;
  	}
  
@@ -71,7 +71,7 @@ index 80c05d3029228..53344f50e0c4b 100644
  	while (iova < end) {
  		if (smmu->features & ARM_SMMU_FEAT_RANGE_INV) {
  			/*
-@@ -2661,9 +2655,26 @@ static void __arm_smmu_tlb_inv_range(struct arm_smmu_cmdq_ent *cmd,
+@@ -2667,9 +2661,26 @@ static void __arm_smmu_tlb_inv_range(struct arm_smmu_cmdq_ent *cmd,
  		}
  
  		cmd->tlbi.addr = iova;
@@ -99,7 +99,7 @@ index 80c05d3029228..53344f50e0c4b 100644
  	arm_smmu_cmdq_batch_submit(smmu, &cmds);
  }
  
-@@ -2719,6 +2730,194 @@ void arm_smmu_tlb_inv_range_asid(unsigned long iova, size_t size, int asid,
+@@ -2725,6 +2736,194 @@ void arm_smmu_tlb_inv_range_asid(unsigned long iova, size_t size, int asid,
  	__arm_smmu_tlb_inv_range(&cmd, iova, size, granule, smmu_domain);
  }
  

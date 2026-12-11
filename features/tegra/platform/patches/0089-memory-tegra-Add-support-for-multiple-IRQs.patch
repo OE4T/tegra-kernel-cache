@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Ketan Patil <ketanp@nvidia.com>
 Date: Thu, 26 Feb 2026 16:31:12 +0000
-Subject: [PATCH 089/217] memory: tegra: Add support for multiple IRQs
+Subject: [PATCH 089/215] memory: tegra: Add support for multiple IRQs
 
 Add support to handle multiple MC interrupts lines, as supported by
 Tegra264. Turn the single IRQ handler callback into a counted array to
@@ -128,10 +128,10 @@ index c5529f79fbb42..d8d9fd2414436 100644
  };
  #endif /* CONFIG_ARCH_TEGRA_132_SOC */
 diff --git a/drivers/memory/tegra/tegra186.c b/drivers/memory/tegra/tegra186.c
-index 51e2dd628fb47..eb1eaaffc79a8 100644
+index 223c4ad271c12..63d5d8c5ca956 100644
 --- a/drivers/memory/tegra/tegra186.c
 +++ b/drivers/memory/tegra/tegra186.c
-@@ -174,7 +174,6 @@ const struct tegra_mc_ops tegra186_mc_ops = {
+@@ -175,7 +175,6 @@ const struct tegra_mc_ops tegra186_mc_ops = {
  	.remove = tegra186_mc_remove,
  	.resume = tegra186_mc_resume,
  	.probe_device = tegra186_mc_probe_device,
@@ -139,7 +139,7 @@ index 51e2dd628fb47..eb1eaaffc79a8 100644
  };
  
  #if defined(CONFIG_ARCH_TEGRA_186_SOC)
-@@ -915,5 +914,7 @@ const struct tegra_mc_soc tegra186_mc_soc = {
+@@ -916,5 +915,7 @@ const struct tegra_mc_soc tegra186_mc_soc = {
  	.ch_intmask = 0x0000000f,
  	.global_intstatus_channel_shift = 0,
  	.regs = &tegra20_mc_regs,

@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Nicolin Chen <nicolinc@nvidia.com>
 Date: Tue, 17 Mar 2026 00:59:23 -0700
-Subject: [PATCH 061/217] iommu/arm-smmu-v3: Perform per-domain invalidations
+Subject: [PATCH 061/215] iommu/arm-smmu-v3: Perform per-domain invalidations
  using arm_smmu_invs
 
 Replace the old invalidation functions with arm_smmu_domain_inv_range() in
@@ -83,7 +83,7 @@ index 006d8159622d1..4cd60d3c450ac 100644
  	/*
  	 * Notice that the arm_smmu_mm_arch_invalidate_secondary_tlbs op can
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 53344f50e0c4b..c6dbf3cce22d5 100644
+index 809aab9d34722..2581dedf61787 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -1289,16 +1289,6 @@ struct arm_smmu_invs *arm_smmu_invs_purge(struct arm_smmu_invs *invs)
@@ -103,7 +103,7 @@ index 53344f50e0c4b..c6dbf3cce22d5 100644
  
  /*
   * Based on the value of ent report which bits of the STE the HW will access. It
-@@ -2510,90 +2500,27 @@ static int arm_smmu_atc_inv_master(struct arm_smmu_master *master,
+@@ -2516,90 +2506,27 @@ static int arm_smmu_atc_inv_master(struct arm_smmu_master *master,
  	return arm_smmu_cmdq_batch_submit(master->smmu, &cmds);
  }
  
@@ -208,7 +208,7 @@ index 53344f50e0c4b..c6dbf3cce22d5 100644
  }
  
  static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
-@@ -2605,7 +2532,7 @@ static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
+@@ -2611,7 +2538,7 @@ static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
  	unsigned long end = iova + size, num_pages = 0, tg = pgsize;
  	size_t inv_range = granule;
  
@@ -217,7 +217,7 @@ index 53344f50e0c4b..c6dbf3cce22d5 100644
  		return;
  
  	if (smmu->features & ARM_SMMU_FEAT_RANGE_INV) {
-@@ -2660,76 +2587,6 @@ static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
+@@ -2666,76 +2593,6 @@ static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
  	}
  }
  
@@ -294,7 +294,7 @@ index 53344f50e0c4b..c6dbf3cce22d5 100644
  static bool arm_smmu_inv_size_too_big(struct arm_smmu_device *smmu, size_t size,
  				      size_t granule)
  {
-@@ -2931,7 +2788,9 @@ static void arm_smmu_tlb_inv_page_nosync(struct iommu_iotlb_gather *gather,
+@@ -2937,7 +2794,9 @@ static void arm_smmu_tlb_inv_page_nosync(struct iommu_iotlb_gather *gather,
  static void arm_smmu_tlb_inv_walk(unsigned long iova, size_t size,
  				  size_t granule, void *cookie)
  {
@@ -305,7 +305,7 @@ index 53344f50e0c4b..c6dbf3cce22d5 100644
  }
  
  static const struct iommu_flush_ops arm_smmu_flush_ops = {
-@@ -4201,9 +4060,9 @@ static void arm_smmu_iotlb_sync(struct iommu_domain *domain,
+@@ -4207,9 +4066,9 @@ static void arm_smmu_iotlb_sync(struct iommu_domain *domain,
  	if (!gather->pgsize)
  		return;
  

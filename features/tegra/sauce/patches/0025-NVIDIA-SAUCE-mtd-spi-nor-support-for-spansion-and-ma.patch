@@ -22,10 +22,10 @@ Tested-by: mobile promotions <svcmobile_promotions@nvidia.com>
 Reviewed-by: mobile promotions <svcmobile_promotions@nvidia.com>
 
 diff --git a/drivers/mtd/spi-nor/macronix.c b/drivers/mtd/spi-nor/macronix.c
-index e97f5cbd9aad2..0e91c726b4b69 100644
+index c854a1163a475..96c9a776f8292 100644
 --- a/drivers/mtd/spi-nor/macronix.c
 +++ b/drivers/mtd/spi-nor/macronix.c
-@@ -225,6 +225,12 @@ static const struct flash_info macronix_nor_parts[] = {
+@@ -227,6 +227,12 @@ static const struct flash_info macronix_nor_parts[] = {
  		.id = SNOR_ID(0xc2, 0x81, 0x3a),
  		.n_banks = 4,
  		.flags = SPI_NOR_RWW,
@@ -39,10 +39,10 @@ index e97f5cbd9aad2..0e91c726b4b69 100644
  		/* MX25L3255E */
  		.id = SNOR_ID(0xc2, 0x9e, 0x16),
 diff --git a/drivers/mtd/spi-nor/spansion.c b/drivers/mtd/spi-nor/spansion.c
-index 5a9f6483ac4fb..be599c0682da7 100644
+index d5e72c6accdfe..a7f56bc8b385d 100644
 --- a/drivers/mtd/spi-nor/spansion.c
 +++ b/drivers/mtd/spi-nor/spansion.c
-@@ -941,6 +941,12 @@ static const struct flash_info spansion_nor_parts[] = {
+@@ -934,6 +934,12 @@ static const struct flash_info spansion_nor_parts[] = {
  		.size = SZ_16M,
  		.no_sfdp_flags = SPI_NOR_DUAL_READ | SPI_NOR_QUAD_READ,
  		.mfr_flags = USE_CLSR,

@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Nicolin Chen <nicolinc@nvidia.com>
 Date: Tue, 17 Mar 2026 00:59:18 -0700
-Subject: [PATCH 056/217] iommu/arm-smmu-v3: Add an inline
+Subject: [PATCH 056/215] iommu/arm-smmu-v3: Add an inline
  arm_smmu_domain_free()
 
 There will be a bit more things to free than smmu_domain itself. So keep a
@@ -37,10 +37,10 @@ index c1eb2ae2023ff..006d8159622d1 100644
  	return ERR_PTR(ret);
  }
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index d500b328039e5..ae5cefc83cad6 100644
+index bcc8ea582db06..e25828f98d456 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-@@ -2560,7 +2560,7 @@ static void arm_smmu_domain_free_paging(struct iommu_domain *domain)
+@@ -2566,7 +2566,7 @@ static void arm_smmu_domain_free_paging(struct iommu_domain *domain)
  			ida_free(&smmu->vmid_map, cfg->vmid);
  	}
  
@@ -49,7 +49,7 @@ index d500b328039e5..ae5cefc83cad6 100644
  }
  
  static int arm_smmu_domain_finalise_s1(struct arm_smmu_device *smmu,
-@@ -3427,7 +3427,7 @@ arm_smmu_domain_alloc_paging_flags(struct device *dev, u32 flags,
+@@ -3433,7 +3433,7 @@ arm_smmu_domain_alloc_paging_flags(struct device *dev, u32 flags,
  	return &smmu_domain->domain;
  
  err_free:

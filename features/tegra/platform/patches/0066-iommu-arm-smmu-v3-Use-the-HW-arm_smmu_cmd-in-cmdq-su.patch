@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Jason Gunthorpe <jgg@nvidia.com>
 Date: Wed, 13 May 2026 20:57:42 -0300
-Subject: [PATCH 066/217] iommu/arm-smmu-v3: Use the HW arm_smmu_cmd in cmdq
+Subject: [PATCH 066/215] iommu/arm-smmu-v3: Use the HW arm_smmu_cmd in cmdq
  submission functions
 
 Continue removing struct arm_smmu_cmdq_ent in favour of the HW based
@@ -23,7 +23,7 @@ Tested-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index e5f9b28013d5c..43fcb63c486cc 100644
+index 12e4763a0b2ce..db8c6fb62033f 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -920,31 +920,23 @@ int arm_smmu_cmdq_issue_cmdlist(struct arm_smmu_device *smmu,
@@ -83,7 +83,7 @@ index e5f9b28013d5c..43fcb63c486cc 100644
  	/*
  	 * Don't send a SYNC, it doesn't do anything for RESUME or PRI_RESP.
  	 * RESUME consumption guarantees that the stalled transaction will be
-@@ -1861,14 +1856,16 @@ static void arm_smmu_ste_writer_sync_entry(struct arm_smmu_entry_writer *writer)
+@@ -1867,14 +1862,16 @@ static void arm_smmu_ste_writer_sync_entry(struct arm_smmu_entry_writer *writer)
  {
  	struct arm_smmu_ste_writer *ste_writer =
  		container_of(writer, struct arm_smmu_ste_writer, writer);
@@ -101,7 +101,7 @@ index e5f9b28013d5c..43fcb63c486cc 100644
  	arm_smmu_cmdq_issue_cmd_with_sync(writer->master->smmu, &cmd);
  }
  
-@@ -1896,11 +1893,13 @@ static void arm_smmu_write_ste(struct arm_smmu_master *master, u32 sid,
+@@ -1902,11 +1899,13 @@ static void arm_smmu_write_ste(struct arm_smmu_master *master, u32 sid,
  	/* It's likely that we'll want to use the new STE soon */
  	if (!(smmu->options & ARM_SMMU_OPT_SKIP_PREFETCH)) {
  		struct arm_smmu_cmdq_ent
@@ -116,7 +116,7 @@ index e5f9b28013d5c..43fcb63c486cc 100644
  		arm_smmu_cmdq_issue_cmd(smmu, &prefetch_cmd);
  	}
  }
-@@ -2328,7 +2327,7 @@ static void arm_smmu_handle_ppr(struct arm_smmu_device *smmu, u64 *evt)
+@@ -2334,7 +2333,7 @@ static void arm_smmu_handle_ppr(struct arm_smmu_device *smmu, u64 *evt)
  		 evt[1] & PRIQ_1_ADDR_MASK);
  
  	if (last) {
@@ -125,7 +125,7 @@ index e5f9b28013d5c..43fcb63c486cc 100644
  			.opcode			= CMDQ_OP_PRI_RESP,
  			.substream_valid	= ssv,
  			.pri			= {
-@@ -2338,7 +2337,9 @@ static void arm_smmu_handle_ppr(struct arm_smmu_device *smmu, u64 *evt)
+@@ -2344,7 +2343,9 @@ static void arm_smmu_handle_ppr(struct arm_smmu_device *smmu, u64 *evt)
  				.resp	= PRI_RESP_DENY,
  			},
  		};
@@ -135,7 +135,7 @@ index e5f9b28013d5c..43fcb63c486cc 100644
  		arm_smmu_cmdq_issue_cmd(smmu, &cmd);
  	}
  }
-@@ -3444,6 +3445,7 @@ arm_smmu_install_new_domain_invs(struct arm_smmu_attach_state *state)
+@@ -3450,6 +3451,7 @@ arm_smmu_install_new_domain_invs(struct arm_smmu_attach_state *state)
  static void arm_smmu_inv_flush_iotlb_tag(struct arm_smmu_inv *inv)
  {
  	struct arm_smmu_cmdq_ent cmd = {};
@@ -143,7 +143,7 @@ index e5f9b28013d5c..43fcb63c486cc 100644
  
  	switch (inv->type) {
  	case INV_TYPE_S1_ASID:
-@@ -3458,7 +3460,8 @@ static void arm_smmu_inv_flush_iotlb_tag(struct arm_smmu_inv *inv)
+@@ -3464,7 +3466,8 @@ static void arm_smmu_inv_flush_iotlb_tag(struct arm_smmu_inv *inv)
  	}
  
  	cmd.opcode = inv->nsize_opcode;
@@ -153,7 +153,7 @@ index e5f9b28013d5c..43fcb63c486cc 100644
  }
  
  /* Should be installed after arm_smmu_install_ste_for_dev() */
-@@ -4859,7 +4862,8 @@ static int arm_smmu_device_reset(struct arm_smmu_device *smmu)
+@@ -4871,7 +4874,8 @@ static int arm_smmu_device_reset(struct arm_smmu_device *smmu)
  {
  	int ret;
  	u32 reg, enables;
@@ -163,7 +163,7 @@ index e5f9b28013d5c..43fcb63c486cc 100644
  
  	/* Clear CR0 and sync (disables SMMU and queue processing) */
  	reg = readl_relaxed(smmu->base + ARM_SMMU_CR0);
-@@ -4906,16 +4910,19 @@ static int arm_smmu_device_reset(struct arm_smmu_device *smmu)
+@@ -4918,16 +4922,19 @@ static int arm_smmu_device_reset(struct arm_smmu_device *smmu)
  	}
  
  	/* Invalidate any cached configuration */

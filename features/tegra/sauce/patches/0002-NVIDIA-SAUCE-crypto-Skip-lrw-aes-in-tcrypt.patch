@@ -13,10 +13,10 @@ GVS: Gerrit_Virtual_Submit <buildbot_gerritrpt@nvidia.com>
 Reviewed-by: Laxman Dewangan <ldewangan@nvidia.com>
 
 diff --git a/crypto/tcrypt.c b/crypto/tcrypt.c
-index e86d1470227cc..41916804efef8 100644
+index 4535d8156d0fc..2a4bf88e2e155 100644
 --- a/crypto/tcrypt.c
 +++ b/crypto/tcrypt.c
-@@ -1520,10 +1520,10 @@ static int do_test(const char *alg, u32 type, u32 mask, int m, u32 num_mb)
+@@ -1540,10 +1540,10 @@ static int do_test(const char *alg, u32 type, u32 mask, int m, u32 num_mb)
  	case 10:
  		ret = min(ret, tcrypt_test("ecb(aes)"));
  		ret = min(ret, tcrypt_test("cbc(aes)"));
@@ -28,7 +28,7 @@ index e86d1470227cc..41916804efef8 100644
  		ret = min(ret, tcrypt_test("rfc3686(ctr(aes))"));
  		ret = min(ret, tcrypt_test("xctr(aes)"));
  #endif
-@@ -2828,7 +2828,7 @@ static int __init tcrypt_mod_init(void)
+@@ -2848,7 +2848,7 @@ static int __init tcrypt_mod_init(void)
  		pr_err("one or more tests failed!\n");
  		goto err_free_tv;
  	} else {

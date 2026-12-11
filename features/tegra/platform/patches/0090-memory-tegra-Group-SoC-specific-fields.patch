@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Ketan Patil <ketanp@nvidia.com>
 Date: Thu, 26 Feb 2026 16:31:13 +0000
-Subject: [PATCH 090/217] memory: tegra: Group SoC specific fields
+Subject: [PATCH 090/215] memory: tegra: Group SoC specific fields
 
 Introduce new SoC specific fields in tegra_mc_soc struct for high
 address mask and error status type mask because Tegra264 has different
@@ -102,10 +102,10 @@ index d8d9fd2414436..51bf844bee0bf 100644
  };
  #endif /* CONFIG_ARCH_TEGRA_132_SOC */
 diff --git a/drivers/memory/tegra/tegra186.c b/drivers/memory/tegra/tegra186.c
-index eb1eaaffc79a8..94cad76c52ac8 100644
+index 63d5d8c5ca956..b3c020009d3ad 100644
 --- a/drivers/memory/tegra/tegra186.c
 +++ b/drivers/memory/tegra/tegra186.c
-@@ -916,5 +916,7 @@ const struct tegra_mc_soc tegra186_mc_soc = {
+@@ -917,5 +917,7 @@ const struct tegra_mc_soc tegra186_mc_soc = {
  	.regs = &tegra20_mc_regs,
  	.handle_irq = tegra30_mc_irq_handlers,
  	.num_interrupts = ARRAY_SIZE(tegra30_mc_irq_handlers),

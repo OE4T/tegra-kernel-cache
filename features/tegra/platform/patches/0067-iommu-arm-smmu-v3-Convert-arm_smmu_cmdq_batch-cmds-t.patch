@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Jason Gunthorpe <jgg@nvidia.com>
 Date: Wed, 13 May 2026 20:57:43 -0300
-Subject: [PATCH 067/217] iommu/arm-smmu-v3: Convert arm_smmu_cmdq_batch cmds
+Subject: [PATCH 067/215] iommu/arm-smmu-v3: Convert arm_smmu_cmdq_batch cmds
  to struct arm_smmu_cmd
 
 Convert the batch's type to also get the remaining helper functions to
@@ -87,7 +87,7 @@ index 7afb574140399..2fca6a5c01ba1 100644
  		if (ret) {
  			cur--;
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 43fcb63c486cc..bd4d883d2b12f 100644
+index db8c6fb62033f..48bb9c935f1c2 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -267,9 +267,12 @@ static int queue_remove_raw(struct arm_smmu_queue *q, u64 *ent)
@@ -259,7 +259,7 @@ index 43fcb63c486cc..bd4d883d2b12f 100644
  	arm_smmu_cmdq_issue_cmd(master->smmu, &hw_cmd);
  
  	/*
-@@ -1865,7 +1869,7 @@ static void arm_smmu_ste_writer_sync_entry(struct arm_smmu_entry_writer *writer)
+@@ -1871,7 +1875,7 @@ static void arm_smmu_ste_writer_sync_entry(struct arm_smmu_entry_writer *writer)
  	};
  	struct arm_smmu_cmd cmd;
  
@@ -268,7 +268,7 @@ index 43fcb63c486cc..bd4d883d2b12f 100644
  	arm_smmu_cmdq_issue_cmd_with_sync(writer->master->smmu, &cmd);
  }
  
-@@ -1899,7 +1903,7 @@ static void arm_smmu_write_ste(struct arm_smmu_master *master, u32 sid,
+@@ -1905,7 +1909,7 @@ static void arm_smmu_write_ste(struct arm_smmu_master *master, u32 sid,
  					 } };
  		struct arm_smmu_cmd prefetch_cmd;
  
@@ -277,7 +277,7 @@ index 43fcb63c486cc..bd4d883d2b12f 100644
  		arm_smmu_cmdq_issue_cmd(smmu, &prefetch_cmd);
  	}
  }
-@@ -2339,7 +2343,7 @@ static void arm_smmu_handle_ppr(struct arm_smmu_device *smmu, u64 *evt)
+@@ -2345,7 +2349,7 @@ static void arm_smmu_handle_ppr(struct arm_smmu_device *smmu, u64 *evt)
  		};
  		struct arm_smmu_cmd cmd;
  
@@ -286,7 +286,7 @@ index 43fcb63c486cc..bd4d883d2b12f 100644
  		arm_smmu_cmdq_issue_cmd(smmu, &cmd);
  	}
  }
-@@ -3460,7 +3464,7 @@ static void arm_smmu_inv_flush_iotlb_tag(struct arm_smmu_inv *inv)
+@@ -3466,7 +3470,7 @@ static void arm_smmu_inv_flush_iotlb_tag(struct arm_smmu_inv *inv)
  	}
  
  	cmd.opcode = inv->nsize_opcode;
@@ -295,7 +295,7 @@ index 43fcb63c486cc..bd4d883d2b12f 100644
  	arm_smmu_cmdq_issue_cmd_with_sync(inv->smmu, &hw_cmd);
  }
  
-@@ -4911,18 +4915,18 @@ static int arm_smmu_device_reset(struct arm_smmu_device *smmu)
+@@ -4923,18 +4927,18 @@ static int arm_smmu_device_reset(struct arm_smmu_device *smmu)
  
  	/* Invalidate any cached configuration */
  	ent.opcode = CMDQ_OP_CFGI_ALL;

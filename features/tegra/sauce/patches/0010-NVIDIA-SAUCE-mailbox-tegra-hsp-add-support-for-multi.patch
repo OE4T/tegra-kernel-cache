@@ -20,7 +20,7 @@ Tested-by: Abhilash G <abhilashg@nvidia.com>
 Reviewed-by: Abhilash G <abhilashg@nvidia.com>
 
 diff --git a/drivers/mailbox/tegra-hsp.c b/drivers/mailbox/tegra-hsp.c
-index 7991e8dba579f..d80ef4aebabc6 100644
+index 1ae0fbae5a630..9cd377d6a15f7 100644
 --- a/drivers/mailbox/tegra-hsp.c
 +++ b/drivers/mailbox/tegra-hsp.c
 @@ -73,8 +73,15 @@ struct tegra_hsp_sm_ops {
@@ -245,9 +245,9 @@ index 7991e8dba579f..d80ef4aebabc6 100644
  		if (irq <= 0)
  			continue;
  
-@@ -716,22 +792,26 @@ static int tegra_hsp_request_shared_irq(struct tegra_hsp *hsp)
+@@ -713,22 +789,26 @@ static int tegra_hsp_request_shared_irq(struct tegra_hsp *hsp)
+ 		if (err < 0)
  			continue;
- 		}
  
 -		hsp->shared_irq = i;
 +		hsp->shared_irqs[i].enabled = true;
@@ -280,7 +280,7 @@ index 7991e8dba579f..d80ef4aebabc6 100644
  }
  
  static int tegra_hsp_probe(struct platform_device *pdev)
-@@ -783,7 +863,8 @@ static int tegra_hsp_probe(struct platform_device *pdev)
+@@ -780,7 +860,8 @@ static int tegra_hsp_probe(struct platform_device *pdev)
  
  			err = platform_get_irq_byname_optional(pdev, name);
  			if (err >= 0) {

@@ -18,7 +18,7 @@ Tested-by: Petlozu Pravareshwar <petlozup@nvidia.com>
 GVS: buildbot_gerritrpt <buildbot_gerritrpt@nvidia.com>
 
 diff --git a/drivers/spi/spi-tegra114.c b/drivers/spi/spi-tegra114.c
-index b696c34d83de3..d734327f66122 100644
+index 98b66105cff5e..ec8b29e0d4bc5 100644
 --- a/drivers/spi/spi-tegra114.c
 +++ b/drivers/spi/spi-tegra114.c
 @@ -57,6 +57,7 @@
@@ -48,7 +48,7 @@ index b696c34d83de3..d734327f66122 100644
  
  		/* GPIO based chip select control */
  		if (spi_get_csgpiod(spi, 0))
-@@ -1347,6 +1351,8 @@ static int tegra_spi_probe(struct platform_device *pdev)
+@@ -1350,6 +1354,8 @@ static int tegra_spi_probe(struct platform_device *pdev)
  		goto exit_free_host;
  	}
  
@@ -57,15 +57,15 @@ index b696c34d83de3..d734327f66122 100644
  	tspi->base = devm_platform_get_and_ioremap_resource(pdev, 0, &r);
  	if (IS_ERR(tspi->base)) {
  		ret = PTR_ERR(tspi->base);
-@@ -1406,6 +1412,8 @@ static int tegra_spi_probe(struct platform_device *pdev)
+@@ -1409,6 +1415,8 @@ static int tegra_spi_probe(struct platform_device *pdev)
  	reset_control_assert(tspi->rst);
  	udelay(2);
  	reset_control_deassert(tspi->rst);
 +	tspi->def_command1_reg  = tegra_spi_readl(tspi, SPI_COMMAND1);
 +	tspi->def_command1_reg |= SPI_CS_SEL(tspi->def_chip_select);
  	tspi->def_command1_reg  = SPI_M_S;
- 	tegra_spi_writel(tspi, tspi->def_command1_reg, SPI_COMMAND1);
- 	tspi->spi_cs_timing1 = tegra_spi_readl(tspi, SPI_CS_TIMING1);
+ 
+ 	/*
 -- 
 2.53.0
 

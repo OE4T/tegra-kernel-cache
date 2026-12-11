@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Nirmoy Das <nirmoyd@nvidia.com>
 Date: Wed, 17 Dec 2025 07:45:29 -0800
-Subject: [PATCH 105/217] PCI: Add PCI_BRIDGE_NO_ALIAS quirk for ASPEED AST1150
+Subject: [PATCH 105/215] PCI: Add PCI_BRIDGE_NO_ALIAS quirk for ASPEED AST1150
 
 ASPEED BMC controllers have VGA and USB functions behind a PCIe-to-PCI
 bridge that causes them to share the same StreamID:
@@ -28,7 +28,7 @@ Link: https://patch.msgid.link/20251217154529.377586-2-nirmoyd@nvidia.com
 (cherry picked from commit 550a190494a0d3e933dd6f3b2e9c430f94a30a8c)
 
 diff --git a/drivers/pci/quirks.c b/drivers/pci/quirks.c
-index 812b01d24fc47..550c4bae031a6 100644
+index d0552b7bf9783..11877b17a1354 100644
 --- a/drivers/pci/quirks.c
 +++ b/drivers/pci/quirks.c
 @@ -4496,6 +4496,16 @@ DECLARE_PCI_FIXUP_HEADER(PCI_VENDOR_ID_BROADCOM, 0x9000,

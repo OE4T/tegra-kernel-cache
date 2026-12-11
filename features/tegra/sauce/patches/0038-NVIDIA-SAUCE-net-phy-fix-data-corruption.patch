@@ -36,10 +36,10 @@ index a9521edace3b1..1af3151deca76 100644
  
  	/* Configure flow control */
 diff --git a/drivers/net/phy/realtek/realtek_main.c b/drivers/net/phy/realtek/realtek_main.c
-index 191e258abd0c4..2a0f7969d6ae5 100644
+index f8b9ee0ff8c0d..7abd7f83615d3 100644
 --- a/drivers/net/phy/realtek/realtek_main.c
 +++ b/drivers/net/phy/realtek/realtek_main.c
-@@ -661,8 +661,8 @@ static int rtl8211f_config_init(struct phy_device *phydev)
+@@ -702,8 +702,8 @@ static int rtl8211f_config_init(struct phy_device *phydev)
  	}
  
  	/* Advertise Flow Control */
@@ -49,7 +49,7 @@ index 191e258abd0c4..2a0f7969d6ae5 100644
 +	linkmode_set_bit(ETHTOOL_LINK_MODE_Asym_Pause_BIT, phydev->supported);
  	linkmode_copy(phydev->advertising, phydev->supported);
  
- 	return genphy_soft_reset(phydev);
+ 	return rtl8211f_config_phy_eee(phydev);
 -- 
 2.53.0
 

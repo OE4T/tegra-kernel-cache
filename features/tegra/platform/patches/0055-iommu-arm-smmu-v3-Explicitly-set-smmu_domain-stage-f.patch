@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Nicolin Chen <nicolinc@nvidia.com>
 Date: Tue, 17 Mar 2026 00:59:17 -0700
-Subject: [PATCH 055/217] iommu/arm-smmu-v3: Explicitly set smmu_domain->stage
+Subject: [PATCH 055/215] iommu/arm-smmu-v3: Explicitly set smmu_domain->stage
  for SVA
 
 Both the ARM_SMMU_DOMAIN_S1 case and the SVA case use ASID, requiring ASID
@@ -33,10 +33,10 @@ index 80b56d1501b14..c1eb2ae2023ff 100644
  
  	ret = xa_alloc(&arm_smmu_asid_xa, &asid, smmu_domain,
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index ef9f5fad4f258..d500b328039e5 100644
+index d618bd2bd828f..bcc8ea582db06 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-@@ -3133,6 +3133,9 @@ static int arm_smmu_attach_dev(struct iommu_domain *domain, struct device *dev,
+@@ -3139,6 +3139,9 @@ static int arm_smmu_attach_dev(struct iommu_domain *domain, struct device *dev,
  		arm_smmu_install_ste_for_dev(master, &target);
  		arm_smmu_clear_cd(master, IOMMU_NO_PASID);
  		break;

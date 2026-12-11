@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Nicolin Chen <nicolinc@nvidia.com>
 Date: Tue, 13 Jan 2026 05:49:32 +0000
-Subject: [PATCH 053/217] iommu/tegra241-cmdqv: Decouple driver from ACPI
+Subject: [PATCH 053/215] iommu/tegra241-cmdqv: Decouple driver from ACPI
 
 A platform device is created by acpi_create_platform_device() per CMDQV's
 adev. That means there is no point in going through _CRS of ACPI.
@@ -27,10 +27,10 @@ index ef42bbe07dbef..5fac08b89deea 100644
  	  Support for NVIDIA CMDQ-Virtualization extension for ARM SMMUv3. The
  	  CMDQ-V extension is similar to v3.3 ECMDQ for multi command queues
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 41c66c6498eb2..8f26fad4c83b1 100644
+index 8a678910a18cd..16aa7e7422c52 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-@@ -4652,10 +4652,11 @@ static void acpi_smmu_dsdt_probe_tegra241_cmdqv(struct acpi_iort_node *node,
+@@ -4664,10 +4664,11 @@ static void acpi_smmu_dsdt_probe_tegra241_cmdqv(struct acpi_iort_node *node,
  	adev = acpi_dev_get_first_match_dev("NVDA200C", uid, -1);
  	if (adev) {
  		/* Tegra241 CMDQV driver is responsible for put_device() */

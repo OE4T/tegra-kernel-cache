@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Nicolin Chen <nicolinc@nvidia.com>
 Date: Sat, 21 Mar 2026 15:50:41 -0700
-Subject: [PATCH 063/217] iommu/arm-smmu-v3: Fix typos introduced by
+Subject: [PATCH 063/215] iommu/arm-smmu-v3: Fix typos introduced by
  arm_smmu_invs
 
 These are introduced by separate commits, so not submitting with a "Fixes"
@@ -12,7 +12,7 @@ Reviewed-by: Jason Gunthorpe <jgg@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 25b21f1ee32df..1f88cec076dc0 100644
+index 425c2e5527bf2..83c66f8991b66 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -1128,7 +1128,7 @@ static inline int arm_smmu_invs_iter_next_cmp(struct arm_smmu_invs *invs_l,
@@ -33,7 +33,7 @@ index 25b21f1ee32df..1f88cec076dc0 100644
   */
  VISIBLE_IF_KUNIT
  struct arm_smmu_invs *arm_smmu_invs_purge(struct arm_smmu_invs *invs)
-@@ -2740,7 +2740,7 @@ void arm_smmu_domain_inv_range(struct arm_smmu_domain *smmu_domain,
+@@ -2746,7 +2746,7 @@ void arm_smmu_domain_inv_range(struct arm_smmu_domain *smmu_domain,
  	 * But in a race, these two can be interdependent, making it a special
  	 * case requiring an additional smp_mb() for the write->read ordering.
  	 * Pairing with the dma_wmb() in arm_smmu_install_ste_for_dev(), this

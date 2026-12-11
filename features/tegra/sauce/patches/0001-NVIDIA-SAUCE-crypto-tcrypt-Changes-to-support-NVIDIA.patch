@@ -37,10 +37,10 @@ index a04595f9d0ca4..a6f4f086df73f 100644
  	tristate "Null algorithms"
  	select CRYPTO_ALGAPI
 diff --git a/crypto/tcrypt.c b/crypto/tcrypt.c
-index d1d88debbd71e..e86d1470227cc 100644
+index 6ad27aa0e6417..4535d8156d0fc 100644
 --- a/crypto/tcrypt.c
 +++ b/crypto/tcrypt.c
-@@ -1523,8 +1523,10 @@ static int do_test(const char *alg, u32 type, u32 mask, int m, u32 num_mb)
+@@ -1543,8 +1543,10 @@ static int do_test(const char *alg, u32 type, u32 mask, int m, u32 num_mb)
  		ret = min(ret, tcrypt_test("lrw(aes)"));
  		ret = min(ret, tcrypt_test("xts(aes)"));
  		ret = min(ret, tcrypt_test("ctr(aes)"));

@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Jason Gunthorpe <jgg@nvidia.com>
 Date: Wed, 13 May 2026 20:57:46 -0300
-Subject: [PATCH 070/217] iommu/arm-smmu-v3: Directly encode CMDQ_OP_ATC_INV
+Subject: [PATCH 070/215] iommu/arm-smmu-v3: Directly encode CMDQ_OP_ATC_INV
 
 Add a new command make function and convert all the places using
 ATC_INV.
@@ -31,7 +31,7 @@ Tested-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 3573f03bc46d1..2eca6887aede7 100644
+index d666375045d94..337337e033d0f 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -307,14 +307,6 @@ static int arm_smmu_cmdq_build_cmd(struct arm_smmu_cmd *cmd_out,
@@ -49,7 +49,7 @@ index 3573f03bc46d1..2eca6887aede7 100644
  	case CMDQ_OP_CMD_SYNC:
  		if (ent->sync.msiaddr) {
  			cmd[0] |= FIELD_PREP(CMDQ_SYNC_0_CS, CMDQ_SYNC_0_CS_IRQ);
-@@ -2371,9 +2363,8 @@ static irqreturn_t arm_smmu_combined_irq_handler(int irq, void *dev)
+@@ -2377,9 +2369,8 @@ static irqreturn_t arm_smmu_combined_irq_handler(int irq, void *dev)
  	return IRQ_WAKE_THREAD;
  }
  
@@ -61,7 +61,7 @@ index 3573f03bc46d1..2eca6887aede7 100644
  {
  	size_t log2_span;
  	size_t span_mask;
-@@ -2395,17 +2386,6 @@ arm_smmu_atc_inv_to_cmd(int ssid, unsigned long iova, size_t size,
+@@ -2401,17 +2392,6 @@ arm_smmu_atc_inv_to_cmd(int ssid, unsigned long iova, size_t size,
  	 * This has the unpleasant side-effect of invalidating all PASID-tagged
  	 * ATC entries within the address range.
  	 */
@@ -79,7 +79,7 @@ index 3573f03bc46d1..2eca6887aede7 100644
  	page_start	= iova >> inval_grain_shift;
  	page_end	= (iova + size - 1) >> inval_grain_shift;
  
-@@ -2434,24 +2414,25 @@ arm_smmu_atc_inv_to_cmd(int ssid, unsigned long iova, size_t size,
+@@ -2440,24 +2420,25 @@ arm_smmu_atc_inv_to_cmd(int ssid, unsigned long iova, size_t size,
  
  	page_start	&= ~span_mask;
  
@@ -115,7 +115,7 @@ index 3573f03bc46d1..2eca6887aede7 100644
  
  	return arm_smmu_cmdq_batch_submit(master->smmu, &cmds);
  }
-@@ -2650,14 +2631,16 @@ static void __arm_smmu_domain_inv_range(struct arm_smmu_invs *invs,
+@@ -2656,14 +2637,16 @@ static void __arm_smmu_domain_inv_range(struct arm_smmu_invs *invs,
  			arm_smmu_cmdq_batch_add(smmu, &cmds, &cmd);
  			break;
  		case INV_TYPE_ATS:

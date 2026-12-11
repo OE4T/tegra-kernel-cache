@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Jason Gunthorpe <jgg@nvidia.com>
 Date: Wed, 13 May 2026 20:57:48 -0300
-Subject: [PATCH 072/217] iommu/arm-smmu-v3: Directly encode TLBI commands
+Subject: [PATCH 072/215] iommu/arm-smmu-v3: Directly encode TLBI commands
 
 TLBI is more complicated than all the other commands because the
 invalidation loop builds a template command from the struct
@@ -19,7 +19,7 @@ Tested-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 17e44711368a1..51c8b9c807d5f 100644
+index 41671fb3956cc..ff99679752ff3 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -267,53 +267,6 @@ static int queue_remove_raw(struct arm_smmu_queue *q, u64 *ent)
@@ -115,7 +115,7 @@ index 17e44711368a1..51c8b9c807d5f 100644
  static int arm_smmu_cmdq_batch_submit(struct arm_smmu_device *smmu,
  				      struct arm_smmu_cmdq_batch *cmds)
  {
-@@ -2450,12 +2378,14 @@ static void arm_smmu_tlb_inv_context(void *cookie)
+@@ -2456,12 +2384,14 @@ static void arm_smmu_tlb_inv_context(void *cookie)
  
  static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
  					  struct arm_smmu_cmdq_batch *cmds,
@@ -131,7 +131,7 @@ index 17e44711368a1..51c8b9c807d5f 100644
  
  	if (WARN_ON_ONCE(!size))
  		return;
-@@ -2464,7 +2394,7 @@ static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
+@@ -2470,7 +2400,7 @@ static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
  		num_pages = size >> tg;
  
  		/* Convert page size of 12,14,16 (log2) to 1,2,3 */
@@ -140,7 +140,7 @@ index 17e44711368a1..51c8b9c807d5f 100644
  
  		/*
  		 * Determine what level the granule is at. For non-leaf, both
-@@ -2474,8 +2404,8 @@ static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
+@@ -2480,8 +2410,8 @@ static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
  		 * want to use a range command, so avoid the SVA corner case
  		 * where both scale and num could be 0 as well.
  		 */
@@ -151,7 +151,7 @@ index 17e44711368a1..51c8b9c807d5f 100644
  		else if ((num_pages & CMDQ_TLBI_RANGE_NUM_MAX) == 1)
  			num_pages++;
  	}
-@@ -2493,11 +2423,13 @@ static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
+@@ -2499,11 +2429,13 @@ static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
  
  			/* Determine the power of 2 multiple number of pages */
  			scale = __ffs(num_pages);
@@ -167,7 +167,7 @@ index 17e44711368a1..51c8b9c807d5f 100644
  
  			/* range is num * 2^scale * pgsize */
  			inv_range = num << (scale + tg);
-@@ -2506,8 +2438,17 @@ static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
+@@ -2512,8 +2444,17 @@ static void arm_smmu_cmdq_batch_add_range(struct arm_smmu_device *smmu,
  			num_pages -= num << scale;
  		}
  
@@ -187,7 +187,7 @@ index 17e44711368a1..51c8b9c807d5f 100644
  		iova += inv_range;
  	}
  }
-@@ -2538,19 +2479,22 @@ static bool arm_smmu_inv_size_too_big(struct arm_smmu_device *smmu, size_t size,
+@@ -2544,19 +2485,22 @@ static bool arm_smmu_inv_size_too_big(struct arm_smmu_device *smmu, size_t size,
  /* Used by non INV_TYPE_ATS* invalidations */
  static void arm_smmu_inv_to_cmdq_batch(struct arm_smmu_inv *inv,
  				       struct arm_smmu_cmdq_batch *cmds,
@@ -216,7 +216,7 @@ index 17e44711368a1..51c8b9c807d5f 100644
  }
  
  static inline bool arm_smmu_invs_end_batch(struct arm_smmu_inv *cur,
-@@ -2585,38 +2529,39 @@ static void __arm_smmu_domain_inv_range(struct arm_smmu_invs *invs,
+@@ -2591,38 +2535,39 @@ static void __arm_smmu_domain_inv_range(struct arm_smmu_invs *invs,
  			break;
  	while (cur != end) {
  		struct arm_smmu_device *smmu = cur->smmu;
@@ -275,7 +275,7 @@ index 17e44711368a1..51c8b9c807d5f 100644
  			break;
  		case INV_TYPE_ATS:
  			arm_smmu_cmdq_batch_add_cmd(
-@@ -3357,24 +3302,21 @@ arm_smmu_install_new_domain_invs(struct arm_smmu_attach_state *state)
+@@ -3363,24 +3308,21 @@ arm_smmu_install_new_domain_invs(struct arm_smmu_attach_state *state)
  
  static void arm_smmu_inv_flush_iotlb_tag(struct arm_smmu_inv *inv)
  {

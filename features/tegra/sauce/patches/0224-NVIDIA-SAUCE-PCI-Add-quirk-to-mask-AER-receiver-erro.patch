@@ -33,7 +33,7 @@ Reviewed-by: Robert Lin <robelin@nvidia.com>
 (cherry picked from commit 458f31b6eab3ffe60c148802709eff618c8c9b15)
 
 diff --git a/drivers/pci/quirks.c b/drivers/pci/quirks.c
-index 550c4bae031a6..4ad9b7f83d55d 100644
+index 11877b17a1354..3c045d6819847 100644
 --- a/drivers/pci/quirks.c
 +++ b/drivers/pci/quirks.c
 @@ -6410,3 +6410,50 @@ static void pci_mask_replay_timer_timeout(struct pci_dev *pdev)

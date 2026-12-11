@@ -17,10 +17,10 @@ Reviewed-by: Revanth Kumar Uppala <ruppala@nvidia.com>
 (cherry picked from commit f672a3817b827a131011dac4ed5ae6f6904eef90)
 
 diff --git a/drivers/bluetooth/btusb.c b/drivers/bluetooth/btusb.c
-index 8c7d0ac104687..9211efac814ba 100644
+index 1e7ddaf5673d1..35ee6a58ecd29 100644
 --- a/drivers/bluetooth/btusb.c
 +++ b/drivers/bluetooth/btusb.c
-@@ -531,12 +531,10 @@ static const struct usb_device_id quirks_table[] = {
+@@ -530,12 +530,10 @@ static const struct usb_device_id quirks_table[] = {
  	/* Realtek 8822CE Bluetooth devices */
  	{ USB_DEVICE(0x0bda, 0xb00c), .driver_info = BTUSB_REALTEK |
  						     BTUSB_WIDEBAND_SPEECH },

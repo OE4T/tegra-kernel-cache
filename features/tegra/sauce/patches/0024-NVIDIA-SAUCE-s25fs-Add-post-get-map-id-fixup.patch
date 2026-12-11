@@ -89,7 +89,7 @@ index e838c40a25897..1efa61eaec23a 100644
  void spi_nor_try_unlock_all(struct spi_nor *nor);
  void spi_nor_set_mtd_locking_ops(struct spi_nor *nor);
 diff --git a/drivers/mtd/spi-nor/spansion.c b/drivers/mtd/spi-nor/spansion.c
-index 3ba7dcc39032e..5a9f6483ac4fb 100644
+index d807cbd63bfb8..d5e72c6accdfe 100644
 --- a/drivers/mtd/spi-nor/spansion.c
 +++ b/drivers/mtd/spi-nor/spansion.c
 @@ -26,6 +26,7 @@

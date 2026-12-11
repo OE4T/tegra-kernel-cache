@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Ashish Mhetre <amhetre@nvidia.com>
 Date: Sun, 26 Jul 2026 08:19:02 +0000
-Subject: [PATCH 074/217] iommu/arm-smmu-v3: Add CFGI/TLBI-repeat workaround
+Subject: [PATCH 074/215] iommu/arm-smmu-v3: Add CFGI/TLBI-repeat workaround
 
 Tegra264 SMMU instances need every CFGI/TLBI command sequence issued
 twice, with the second issue executing only after the first issue's
@@ -31,7 +31,7 @@ Signed-off-by: Ashish Mhetre <amhetre@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index 17bbd4628bff3..3165fa5a5a1f7 100644
+index d28934dbea789..0c689a49ca77f 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -18,6 +18,7 @@

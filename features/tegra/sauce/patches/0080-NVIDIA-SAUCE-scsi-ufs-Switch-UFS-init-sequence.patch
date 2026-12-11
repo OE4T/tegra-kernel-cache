@@ -18,10 +18,10 @@ Reviewed-on: https://git-master.nvidia.com/r/c/linux-stable/+/2914016
 Reviewed-by: Laxman Dewangan <ldewangan@nvidia.com>
 
 diff --git a/drivers/ufs/core/ufshcd.c b/drivers/ufs/core/ufshcd.c
-index 97f86b6905b56..1bcb7cfcba848 100644
+index d9495e0137a0d..657cb73951b2d 100644
 --- a/drivers/ufs/core/ufshcd.c
 +++ b/drivers/ufs/core/ufshcd.c
-@@ -4710,8 +4710,6 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
+@@ -4774,8 +4774,6 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
  	 * - PA_HSSERIES
  	 */
  	ufshcd_dme_set(hba, UIC_ARG_MIB(PA_RXGEAR), pwr_mode->gear_rx);
@@ -30,7 +30,7 @@ index 97f86b6905b56..1bcb7cfcba848 100644
  	if (pwr_mode->pwr_rx == FASTAUTO_MODE ||
  			pwr_mode->pwr_rx == FAST_MODE)
  		ufshcd_dme_set(hba, UIC_ARG_MIB(PA_RXTERMINATION), true);
-@@ -4719,8 +4717,6 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
+@@ -4783,8 +4781,6 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
  		ufshcd_dme_set(hba, UIC_ARG_MIB(PA_RXTERMINATION), false);
  
  	ufshcd_dme_set(hba, UIC_ARG_MIB(PA_TXGEAR), pwr_mode->gear_tx);
@@ -39,7 +39,7 @@ index 97f86b6905b56..1bcb7cfcba848 100644
  	if (pwr_mode->pwr_tx == FASTAUTO_MODE ||
  			pwr_mode->pwr_tx == FAST_MODE)
  		ufshcd_dme_set(hba, UIC_ARG_MIB(PA_TXTERMINATION), true);
-@@ -4762,6 +4758,20 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
+@@ -4826,6 +4822,20 @@ static int ufshcd_change_power_mode(struct ufs_hba *hba,
  	if (ret) {
  		dev_err(hba->dev,
  			"%s: power mode change failed %d\n", __func__, ret);

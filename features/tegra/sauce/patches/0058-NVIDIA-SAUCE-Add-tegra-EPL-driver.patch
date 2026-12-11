@@ -18,7 +18,7 @@ Tested-by: Abhilash G <abhilashg@nvidia.com>
 Reviewed-by: Abhilash G <abhilashg@nvidia.com>
 
 diff --git a/MAINTAINERS b/MAINTAINERS
-index c83a6d7022eef..1e9874cd260cf 100644
+index 3bc3efa6d78e8..9df4c39325ddb 100644
 --- a/MAINTAINERS
 +++ b/MAINTAINERS
 @@ -25301,6 +25301,14 @@ M:	Jon Hunter <jonathanh@nvidia.com>

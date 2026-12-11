@@ -1,7 +1,7 @@
 From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
 From: Jason Gunthorpe <jgg@nvidia.com>
 Date: Tue, 17 Mar 2026 00:59:19 -0700
-Subject: [PATCH 057/217] iommu/arm-smmu-v3: Introduce a per-domain
+Subject: [PATCH 057/215] iommu/arm-smmu-v3: Introduce a per-domain
  arm_smmu_invs array
 
 Create a new data structure to hold an array of invalidations that need to
@@ -33,7 +33,7 @@ Signed-off-by: Nicolin Chen <nicolinc@nvidia.com>
 Signed-off-by: Will Deacon <will@kernel.org>
 
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3-test.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3-test.c
-index b254a94b2003d..af3b9eec897b8 100644
+index d77064605e04a..e49ee1e78377b 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3-test.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3-test.c
 @@ -592,6 +592,140 @@ static void arm_smmu_v3_write_cd_test_sva_release(struct kunit *test)
@@ -186,7 +186,7 @@ index b254a94b2003d..af3b9eec897b8 100644
  };
  
 diff --git a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
-index ae5cefc83cad6..4b55e69197a59 100644
+index e25828f98d456..f0ef881915ccd 100644
 --- a/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 +++ b/drivers/iommu/arm/arm-smmu-v3/arm-smmu-v3.c
 @@ -26,6 +26,7 @@
@@ -465,7 +465,7 @@ index ae5cefc83cad6..4b55e69197a59 100644
  /* Context descriptor manipulation functions */
  void arm_smmu_tlb_inv_asid(struct arm_smmu_device *smmu, u16 asid)
  {
-@@ -2530,13 +2792,21 @@ static bool arm_smmu_enforce_cache_coherency(struct iommu_domain *domain)
+@@ -2536,13 +2798,21 @@ static bool arm_smmu_enforce_cache_coherency(struct iommu_domain *domain)
  struct arm_smmu_domain *arm_smmu_domain_alloc(void)
  {
  	struct arm_smmu_domain *smmu_domain;

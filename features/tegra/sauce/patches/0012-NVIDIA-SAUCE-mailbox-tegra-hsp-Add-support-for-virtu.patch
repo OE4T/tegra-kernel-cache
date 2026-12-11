@@ -25,7 +25,7 @@ Tested-by: Laxman Dewangan <ldewangan@nvidia.com>
 GVS: Gerrit_Virtual_Submit <buildbot_gerritrpt@nvidia.com>
 
 diff --git a/drivers/mailbox/tegra-hsp.c b/drivers/mailbox/tegra-hsp.c
-index 4376f936cc82e..f89ed6d0646df 100644
+index 575b319d51a54..4b7678403b0ee 100644
 --- a/drivers/mailbox/tegra-hsp.c
 +++ b/drivers/mailbox/tegra-hsp.c
 @@ -115,6 +115,7 @@ struct tegra_hsp_soc {
@@ -81,7 +81,7 @@ index 4376f936cc82e..f89ed6d0646df 100644
  		else
  			mb->ops = &tegra186_hsp_sm_32bit_ops;
  	}
-@@ -836,7 +855,7 @@ static int tegra_hsp_request_shared_irq(struct tegra_hsp *hsp)
+@@ -833,7 +852,7 @@ static int tegra_hsp_request_shared_irq(struct tegra_hsp *hsp)
  		hsp->shared_irqs[i].enabled = true;
  
  		value = tegra_hsp_readl(hsp, HSP_INT_IE(i));
@@ -90,7 +90,7 @@ index 4376f936cc82e..f89ed6d0646df 100644
  			dev_warn(hsp->dev,
  				 "disabling interrupts for si: %d\n", i);
  			tegra_hsp_writel(hsp, 0, HSP_INT_IE(i));
-@@ -1055,6 +1074,7 @@ static const struct tegra_hsp_soc tegra186_hsp_soc = {
+@@ -1048,6 +1067,7 @@ static const struct tegra_hsp_soc tegra186_hsp_soc = {
  	.as_mask = 0xf,
  	.ss_mask = 0xf,
  	.sm_mask = 0xf,
@@ -98,7 +98,7 @@ index 4376f936cc82e..f89ed6d0646df 100644
  };
  
  static const struct tegra_hsp_soc tegra194_hsp_soc = {
-@@ -1072,6 +1092,7 @@ static const struct tegra_hsp_soc tegra194_hsp_soc = {
+@@ -1065,6 +1085,7 @@ static const struct tegra_hsp_soc tegra194_hsp_soc = {
  	.as_mask = 0xf,
  	.ss_mask = 0xf,
  	.sm_mask = 0xf,
@@ -106,7 +106,7 @@ index 4376f936cc82e..f89ed6d0646df 100644
  };
  
  static const struct tegra_hsp_soc tegra234_hsp_soc = {
-@@ -1089,6 +1110,7 @@ static const struct tegra_hsp_soc tegra234_hsp_soc = {
+@@ -1082,6 +1103,7 @@ static const struct tegra_hsp_soc tegra234_hsp_soc = {
  	.as_mask = 0xf,
  	.ss_mask = 0xf,
  	.sm_mask = 0xf,
@@ -114,7 +114,7 @@ index 4376f936cc82e..f89ed6d0646df 100644
  };
  
  static const struct tegra_hsp_soc tegra264_hsp_soc = {
-@@ -1106,6 +1128,25 @@ static const struct tegra_hsp_soc tegra264_hsp_soc = {
+@@ -1099,6 +1121,25 @@ static const struct tegra_hsp_soc tegra264_hsp_soc = {
  	.as_mask = 0xf,
  	.ss_mask = 0xf,
  	.sm_mask = 0xf,
@@ -140,7 +140,7 @@ index 4376f936cc82e..f89ed6d0646df 100644
  };
  
  static const struct of_device_id tegra_hsp_match[] = {
-@@ -1113,6 +1154,7 @@ static const struct of_device_id tegra_hsp_match[] = {
+@@ -1106,6 +1147,7 @@ static const struct of_device_id tegra_hsp_match[] = {
  	{ .compatible = "nvidia,tegra194-hsp", .data = &tegra194_hsp_soc },
  	{ .compatible = "nvidia,tegra234-hsp", .data = &tegra234_hsp_soc },
  	{ .compatible = "nvidia,tegra264-hsp", .data = &tegra264_hsp_soc },
