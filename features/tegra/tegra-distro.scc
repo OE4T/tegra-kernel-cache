@@ -7,3 +7,4 @@ patch distro/patches/0002-drm-tegra-select-DRM_DISPLAY_HDCP_HELPER.patch
 patch distro/patches/0003-drop-kernel-hv-ivc.h.patch
 patch distro/patches/0004-soc-tegra-pmc-tegra264-scratch-regs.patch
 patch distro/patches/0005-soc-tegra-pmc-boot-chain-reg-abstraction.patch
+patch distro/patches/0006-PCI-Allow-larger-RTL8168-read-requests-on-Tegra234.patch
